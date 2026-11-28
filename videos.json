@@ -8511,6 +8511,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/28-11-2026/14h/QUADRA_28-11-2026_14-43-31.jpg"
                 }
               ]
+            },
+            "16h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_28-11-2026_16-21-54.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/28-11-2026/16h/QUADRA_28-11-2026_16-21-54.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/28-11-2026/16h/QUADRA_28-11-2026_16-21-54.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/28-11-2026/16h/QUADRA_28-11-2026_16-21-54.jpg"
+                }
+              ]
             }
           }
         }
@@ -16153,6 +16163,12 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/28-11-2026/16h/QUADRA 1_28-11-2026_16-19-43.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/28-11-2026/16h/QUADRA%201_28-11-2026_16-19-43.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/28-11-2026/16h/QUADRA%201_28-11-2026_16-19-43.jpg"
+                },
+                {
+                  "nome": "QUADRA 1_28-11-2026_16-22-32.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/28-11-2026/16h/QUADRA 1_28-11-2026_16-22-32.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/28-11-2026/16h/QUADRA%201_28-11-2026_16-22-32.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/28-11-2026/16h/QUADRA%201_28-11-2026_16-22-32.jpg"
                 }
               ]
             }
