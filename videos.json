@@ -7939,6 +7939,12 @@
                   "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-11-43.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-11-43.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-11-43.jpg"
+                },
+                {
+                  "nome": "QUADRA_29-11-2026_17-17-46.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-17-46.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-17-46.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/29-11-2026/17h/QUADRA_29-11-2026_17-17-46.jpg"
                 }
               ]
             }
@@ -24622,6 +24628,18 @@
                 }
               ]
             }
+          },
+          "29-11-2026": {
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_29-11-2026_17-16-20.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 2/29-11-2026/17h/QUADRA_29-11-2026_17-16-20.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%202/29-11-2026/17h/QUADRA_29-11-2026_17-16-20.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%202/29-11-2026/17h/QUADRA_29-11-2026_17-16-20.jpg"
+                }
+              ]
+            }
           }
         },
         "QUADRA 3": {
@@ -25117,6 +25135,16 @@
                   "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 4/29-11-2026/13h/QUADRA_29-11-2026_13-40-34.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%204/29-11-2026/13h/QUADRA_29-11-2026_13-40-34.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%204/29-11-2026/13h/QUADRA_29-11-2026_13-40-34.jpg"
+                }
+              ]
+            },
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_29-11-2026_17-17-16.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 4/29-11-2026/17h/QUADRA_29-11-2026_17-17-16.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%204/29-11-2026/17h/QUADRA_29-11-2026_17-17-16.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%204/29-11-2026/17h/QUADRA_29-11-2026_17-17-16.jpg"
                 }
               ]
             }
