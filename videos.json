@@ -16913,6 +16913,12 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/30-11-2026/19h/QUADRA 1_30-11-2026_19-20-15.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/30-11-2026/19h/QUADRA%201_30-11-2026_19-20-15.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/30-11-2026/19h/QUADRA%201_30-11-2026_19-20-15.jpg"
+                },
+                {
+                  "nome": "QUADRA 1_30-11-2026_19-22-43.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/30-11-2026/19h/QUADRA 1_30-11-2026_19-22-43.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/30-11-2026/19h/QUADRA%201_30-11-2026_19-22-43.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/30-11-2026/19h/QUADRA%201_30-11-2026_19-22-43.jpg"
                 }
               ]
             }
@@ -20809,6 +20815,18 @@
                   "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/27-11-2026/20h/QUADRA_27-11-2026_20-15-47.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/27-11-2026/20h/QUADRA_27-11-2026_20-15-47.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/27-11-2026/20h/QUADRA_27-11-2026_20-15-47.jpg"
+                }
+              ]
+            }
+          },
+          "30-11-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_30-11-2026_19-24-05.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/30-11-2026/19h/QUADRA_30-11-2026_19-24-05.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/30-11-2026/19h/QUADRA_30-11-2026_19-24-05.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/30-11-2026/19h/QUADRA_30-11-2026_19-24-05.jpg"
                 }
               ]
             }
