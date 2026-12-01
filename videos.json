@@ -7115,6 +7115,12 @@
                   "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-13-34.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-13-34.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-13-34.jpg"
+                },
+                {
+                  "nome": "QUADRA_01-12-2026_19-22-29.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-22-29.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-22-29.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/01-12-2026/19h/QUADRA_01-12-2026_19-22-29.jpg"
                 }
               ]
             }
@@ -16633,6 +16639,18 @@
           }
         },
         "QUADRA 2": {
+          "01-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 2_01-12-2026_19-23-20.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 2/01-12-2026/19h/QUADRA 2_01-12-2026_19-23-20.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/01-12-2026/19h/QUADRA%202_01-12-2026_19-23-20.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/01-12-2026/19h/QUADRA%202_01-12-2026_19-23-20.jpg"
+                }
+              ]
+            }
+          },
           "25-11-2026": {
             "20h": {
               "_videos": [
