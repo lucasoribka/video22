@@ -13347,6 +13347,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/01-12-2026/10h/BEACH%202_01-12-2026_10-55-40.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "BEACH 2_01-12-2026_20-33-23.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/BEACH 2/01-12-2026/20h/BEACH 2_01-12-2026_20-33-23.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/01-12-2026/20h/BEACH%202_01-12-2026_20-33-23.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/01-12-2026/20h/BEACH%202_01-12-2026_20-33-23.jpg"
+                }
+              ]
             }
           },
           "26-11-2026": {
@@ -26741,6 +26751,12 @@
                   "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Caminho do Saber/01-12-2026/20h/QUADRA_01-12-2026_20-29-30.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/01-12-2026/20h/QUADRA_01-12-2026_20-29-30.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/01-12-2026/20h/QUADRA_01-12-2026_20-29-30.jpg"
+                },
+                {
+                  "nome": "QUADRA_01-12-2026_20-31-24.mp4",
+                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Caminho do Saber/01-12-2026/20h/QUADRA_01-12-2026_20-31-24.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/01-12-2026/20h/QUADRA_01-12-2026_20-31-24.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/01-12-2026/20h/QUADRA_01-12-2026_20-31-24.jpg"
                 }
               ]
             }
