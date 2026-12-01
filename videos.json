@@ -7957,6 +7957,12 @@
                   "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-07-38.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-07-38.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-07-38.jpg"
+                },
+                {
+                  "nome": "QUADRA_01-12-2026_18-18-21.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-18-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-18-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/01-12-2026/18h/QUADRA_01-12-2026_18-18-21.jpg"
                 }
               ]
             }
@@ -16989,6 +16995,18 @@
     "FLORIANÓPOLIS": {
       "CLUBE 93": {
         "QUADRA 1": {
+          "01-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_01-12-2026_18-17-26.mp4",
+                  "path": "/SC/FLORIANÓPOLIS/CLUBE 93/QUADRA 1/01-12-2026/18h/QUADRA_01-12-2026_18-17-26.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%201/01-12-2026/18h/QUADRA_01-12-2026_18-17-26.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%201/01-12-2026/18h/QUADRA_01-12-2026_18-17-26.jpg"
+                }
+              ]
+            }
+          },
           "23-11-2026": {
             "16h": {
               "_videos": [
@@ -22201,6 +22219,16 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 1/01-12-2026/17h/QUADRA_01-12-2026_17-56-59.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/01-12-2026/17h/QUADRA_01-12-2026_17-56-59.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/01-12-2026/17h/QUADRA_01-12-2026_17-56-59.jpg"
+                }
+              ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_01-12-2026_18-19-04.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 1/01-12-2026/18h/QUADRA_01-12-2026_18-19-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/01-12-2026/18h/QUADRA_01-12-2026_18-19-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/01-12-2026/18h/QUADRA_01-12-2026_18-19-04.jpg"
                 }
               ]
             }
