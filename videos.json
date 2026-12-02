@@ -12787,6 +12787,12 @@
                   "path": "/RS/PASSO FUNDO/ROCKET/BEACH 2/02-12-2026/19h/BEACH 2_02-12-2026_19-19-16.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/02-12-2026/19h/BEACH%202_02-12-2026_19-19-16.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/02-12-2026/19h/BEACH%202_02-12-2026_19-19-16.jpg"
+                },
+                {
+                  "nome": "BEACH 2_02-12-2026_19-20-00.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/BEACH 2/02-12-2026/19h/BEACH 2_02-12-2026_19-20-00.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/02-12-2026/19h/BEACH%202_02-12-2026_19-20-00.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/BEACH%202/02-12-2026/19h/BEACH%202_02-12-2026_19-20-00.jpg"
                 }
               ]
             }
@@ -14787,6 +14793,12 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/02-12-2026/19h/TRAVE 1 - CAMPO GRANDE_02-12-2026_19-09-01.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-09-01.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-09-01.jpg"
+                },
+                {
+                  "nome": "TRAVE 1 - CAMPO GRANDE_02-12-2026_19-20-07.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/02-12-2026/19h/TRAVE 1 - CAMPO GRANDE_02-12-2026_19-20-07.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-20-07.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-20-07.jpg"
                 }
               ]
             }
@@ -15475,6 +15487,18 @@
               ]
             }
           },
+          "02-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 3 - ESTACIONAMENTO_02-12-2026_19-20-34.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 3 - ESTACIONAMENTO/02-12-2026/19h/TRAVE 3 - ESTACIONAMENTO_02-12-2026_19-20-34.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/02-12-2026/19h/TRAVE%203%20-%20ESTACIONAMENTO_02-12-2026_19-20-34.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/02-12-2026/19h/TRAVE%203%20-%20ESTACIONAMENTO_02-12-2026_19-20-34.jpg"
+                }
+              ]
+            }
+          },
           "24-11-2026": {
             "22h": {
               "_videos": [
@@ -15737,6 +15761,18 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/01-12-2026/22h/TRAVE 4 - PORTÃO_01-12-2026_22-31-26.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/01-12-2026/22h/TRAVE%204%20-%20PORTÃO_01-12-2026_22-31-26.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/01-12-2026/22h/TRAVE%204%20-%20PORTÃO_01-12-2026_22-31-26.jpg"
+                }
+              ]
+            }
+          },
+          "02-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 4 - PORTÃO_02-12-2026_19-21-01.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/02-12-2026/19h/TRAVE 4 - PORTÃO_02-12-2026_19-21-01.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/02-12-2026/19h/TRAVE%204%20-%20PORTÃO_02-12-2026_19-21-01.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/02-12-2026/19h/TRAVE%204%20-%20PORTÃO_02-12-2026_19-21-01.jpg"
                 }
               ]
             }
