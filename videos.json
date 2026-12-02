@@ -15139,6 +15139,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-50-35.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 1 - CAMPO GRANDE_02-12-2026_20-34-22.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/02-12-2026/20h/TRAVE 1 - CAMPO GRANDE_02-12-2026_20-34-22.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/20h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_20-34-22.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/20h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_20-34-22.jpg"
+                }
+              ]
             }
           },
           "25-11-2026": {
@@ -15429,6 +15439,16 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - CAMPO GRANDE/02-12-2026/19h/TRAVE 2 - CAMPO GRANDE_02-12-2026_19-50-06.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%202%20-%20CAMPO%20GRANDE_02-12-2026_19-50-06.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%202%20-%20CAMPO%20GRANDE_02-12-2026_19-50-06.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 2 - CAMPO GRANDE_02-12-2026_20-33-56.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - CAMPO GRANDE/02-12-2026/20h/TRAVE 2 - CAMPO GRANDE_02-12-2026_20-33-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/02-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_02-12-2026_20-33-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/02-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_02-12-2026_20-33-56.jpg"
                 }
               ]
             }
@@ -22247,6 +22267,12 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/02-12-2026/20h/QUADRA_02-12-2026_20-24-16.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/02-12-2026/20h/QUADRA_02-12-2026_20-24-16.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/02-12-2026/20h/QUADRA_02-12-2026_20-24-16.jpg"
+                },
+                {
+                  "nome": "QUADRA_02-12-2026_20-31-44.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/02-12-2026/20h/QUADRA_02-12-2026_20-31-44.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/02-12-2026/20h/QUADRA_02-12-2026_20-31-44.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/02-12-2026/20h/QUADRA_02-12-2026_20-31-44.jpg"
                 }
               ]
             }
