@@ -14853,6 +14853,12 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/02-12-2026/19h/TRAVE 1 - CAMPO GRANDE_02-12-2026_19-20-07.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-20-07.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-20-07.jpg"
+                },
+                {
+                  "nome": "TRAVE 1 - CAMPO GRANDE_02-12-2026_19-32-57.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/02-12-2026/19h/TRAVE 1 - CAMPO GRANDE_02-12-2026_19-32-57.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-32-57.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/02-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_02-12-2026_19-32-57.jpg"
                 }
               ]
             }
@@ -21287,6 +21293,18 @@
               ]
             }
           },
+          "02-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_02-12-2026_19-31-26.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 1/02-12-2026/19h/QUADRA_02-12-2026_19-31-26.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/02-12-2026/19h/QUADRA_02-12-2026_19-31-26.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/02-12-2026/19h/QUADRA_02-12-2026_19-31-26.jpg"
+                }
+              ]
+            }
+          },
           "27-11-2026": {
             "16h": {
               "_videos": [
@@ -22983,6 +23001,12 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/02-12-2026/19h/QUADRA_02-12-2026_19-29-02.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/02-12-2026/19h/QUADRA_02-12-2026_19-29-02.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/02-12-2026/19h/QUADRA_02-12-2026_19-29-02.jpg"
+                },
+                {
+                  "nome": "QUADRA_02-12-2026_19-30-09.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/02-12-2026/19h/QUADRA_02-12-2026_19-30-09.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/02-12-2026/19h/QUADRA_02-12-2026_19-30-09.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/02-12-2026/19h/QUADRA_02-12-2026_19-30-09.jpg"
                 }
               ]
             }
