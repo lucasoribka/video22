@@ -7987,6 +7987,12 @@
                   "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-14-59.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-14-59.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-14-59.jpg"
+                },
+                {
+                  "nome": "QUADRA_02-12-2026_21-33-26.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-33-26.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-33-26.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/02-12-2026/21h/QUADRA_02-12-2026_21-33-26.jpg"
                 }
               ]
             }
@@ -15045,6 +15051,18 @@
     "BRUSQUE": {
       "CAMPO DO HELINHO": {
         "TRAVE 1 - BAR": {
+          "02-12-2026": {
+            "21h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 1 - BAR_02-12-2026_21-33-56.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - BAR/02-12-2026/21h/TRAVE 1 - BAR_02-12-2026_21-33-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/02-12-2026/21h/TRAVE%201%20-%20BAR_02-12-2026_21-33-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/02-12-2026/21h/TRAVE%201%20-%20BAR_02-12-2026_21-33-56.jpg"
+                }
+              ]
+            }
+          },
           "23-11-2026": {
             "19h": {
               "_videos": [
