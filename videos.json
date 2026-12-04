@@ -235,6 +235,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/04-12-2026/17h/QUADRA_04-12-2026_17-37-12.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/04-12-2026/17h/QUADRA_04-12-2026_17-37-12.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/04-12-2026/17h/QUADRA_04-12-2026_17-37-12.jpg"
+                },
+                {
+                  "nome": "QUADRA_04-12-2026_17-45-56.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/04-12-2026/17h/QUADRA_04-12-2026_17-45-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/04-12-2026/17h/QUADRA_04-12-2026_17-45-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/04-12-2026/17h/QUADRA_04-12-2026_17-45-56.jpg"
                 }
               ]
             }
@@ -1953,6 +1959,18 @@
           }
         },
         "QUADRA 2": {
+          "04-12-2026": {
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_04-12-2026_17-45-27.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/04-12-2026/17h/QUADRA_04-12-2026_17-45-27.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/04-12-2026/17h/QUADRA_04-12-2026_17-45-27.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/04-12-2026/17h/QUADRA_04-12-2026_17-45-27.jpg"
+                }
+              ]
+            }
+          },
           "24-11-2026": {
             "18h": {
               "_videos": [
@@ -9345,6 +9363,16 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Buchaim/04-12-2026/14h/Quadra Buchaim_04-12-2026_14-43-39.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/04-12-2026/14h/Quadra%20Buchaim_04-12-2026_14-43-39.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/04-12-2026/14h/Quadra%20Buchaim_04-12-2026_14-43-39.jpg"
+                }
+              ]
+            },
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "Quadra Buchaim_04-12-2026_17-42-50.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Buchaim/04-12-2026/17h/Quadra Buchaim_04-12-2026_17-42-50.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/04-12-2026/17h/Quadra%20Buchaim_04-12-2026_17-42-50.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/04-12-2026/17h/Quadra%20Buchaim_04-12-2026_17-42-50.jpg"
                 }
               ]
             }
