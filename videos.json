@@ -7361,6 +7361,12 @@
                   "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-12-31.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-12-31.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-12-31.jpg"
+                },
+                {
+                  "nome": "QUADRA_04-12-2026_20-19-37.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-19-37.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-19-37.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/04-12-2026/20h/QUADRA_04-12-2026_20-19-37.jpg"
                 }
               ]
             }
@@ -14461,6 +14467,12 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - CAMPO GRANDE/04-12-2026/20h/TRAVE 2 - CAMPO GRANDE_04-12-2026_20-03-22.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/04-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_04-12-2026_20-03-22.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/04-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_04-12-2026_20-03-22.jpg"
+                },
+                {
+                  "nome": "TRAVE 2 - CAMPO GRANDE_04-12-2026_20-19-53.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - CAMPO GRANDE/04-12-2026/20h/TRAVE 2 - CAMPO GRANDE_04-12-2026_20-19-53.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/04-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_04-12-2026_20-19-53.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20CAMPO%20GRANDE/04-12-2026/20h/TRAVE%202%20-%20CAMPO%20GRANDE_04-12-2026_20-19-53.jpg"
                 }
               ]
             }
@@ -23383,6 +23395,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/04-12-2026/19h/QUADRA_04-12-2026_19-35-59.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_04-12-2026_20-18-29.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 3/04-12-2026/20h/QUADRA_04-12-2026_20-18-29.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/04-12-2026/20h/QUADRA_04-12-2026_20-18-29.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/04-12-2026/20h/QUADRA_04-12-2026_20-18-29.jpg"
+                }
+              ]
             }
           },
           "30-11-2026": {
@@ -26695,6 +26717,16 @@
                   "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Truck Center/04-12-2026/16h/QUADRA_04-12-2026_16-04-51.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/04-12-2026/16h/QUADRA_04-12-2026_16-04-51.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/04-12-2026/16h/QUADRA_04-12-2026_16-04-51.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_04-12-2026_20-18-44.mp4",
+                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Truck Center/04-12-2026/20h/QUADRA_04-12-2026_20-18-44.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/04-12-2026/20h/QUADRA_04-12-2026_20-18-44.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/04-12-2026/20h/QUADRA_04-12-2026_20-18-44.jpg"
                 }
               ]
             }
