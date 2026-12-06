@@ -2739,6 +2739,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/06-12-2026/14h/QUADRA_06-12-2026_14-55-21.jpg"
                 }
               ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_06-12-2026_15-37-57.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/06-12-2026/15h/QUADRA_06-12-2026_15-37-57.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/06-12-2026/15h/QUADRA_06-12-2026_15-37-57.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/06-12-2026/15h/QUADRA_06-12-2026_15-37-57.jpg"
+                }
+              ]
             }
           },
           "27-11-2026": {
@@ -9449,6 +9459,12 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Buchaim/06-12-2026/15h/Quadra Buchaim_06-12-2026_15-07-32.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/06-12-2026/15h/Quadra%20Buchaim_06-12-2026_15-07-32.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/06-12-2026/15h/Quadra%20Buchaim_06-12-2026_15-07-32.jpg"
+                },
+                {
+                  "nome": "Quadra Buchaim_06-12-2026_15-33-48.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Buchaim/06-12-2026/15h/Quadra Buchaim_06-12-2026_15-33-48.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/06-12-2026/15h/Quadra%20Buchaim_06-12-2026_15-33-48.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/06-12-2026/15h/Quadra%20Buchaim_06-12-2026_15-33-48.jpg"
                 }
               ]
             }
