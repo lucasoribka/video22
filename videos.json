@@ -2453,6 +2453,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/05-12-2026/21h/QUADRA_05-12-2026_21-14-42.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-14-42.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-14-42.jpg"
+                },
+                {
+                  "nome": "QUADRA_05-12-2026_21-57-10.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/05-12-2026/21h/QUADRA_05-12-2026_21-57-10.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-57-10.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-57-10.jpg"
                 }
               ]
             }
@@ -15749,6 +15755,16 @@
                   "path": "/SC/FLORIANÓPOLIS/CLUBE 93/QUADRA 2/05-12-2026/16h/QUADRA_05-12-2026_16-24-42.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/05-12-2026/16h/QUADRA_05-12-2026_16-24-42.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/05-12-2026/16h/QUADRA_05-12-2026_16-24-42.jpg"
+                }
+              ]
+            },
+            "21h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_05-12-2026_21-52-57.mp4",
+                  "path": "/SC/FLORIANÓPOLIS/CLUBE 93/QUADRA 2/05-12-2026/21h/QUADRA_05-12-2026_21-52-57.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-52-57.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/05-12-2026/21h/QUADRA_05-12-2026_21-52-57.jpg"
                 }
               ]
             }
