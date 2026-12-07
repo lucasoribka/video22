@@ -971,6 +971,18 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/07-12-2026/19h/QUADRA_07-12-2026_19-16-01.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-16-01.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-16-01.jpg"
+                },
+                {
+                  "nome": "QUADRA_07-12-2026_19-18-04.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/07-12-2026/19h/QUADRA_07-12-2026_19-18-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-18-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-18-04.jpg"
+                },
+                {
+                  "nome": "QUADRA_07-12-2026_19-18-46.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/07-12-2026/19h/QUADRA_07-12-2026_19-18-46.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-18-46.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/07-12-2026/19h/QUADRA_07-12-2026_19-18-46.jpg"
                 }
               ]
             }
@@ -13413,6 +13425,12 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/07-12-2026/19h/TRAVE 1 - CAMPO GRANDE_07-12-2026_19-09-06.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/07-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_07-12-2026_19-09-06.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/07-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_07-12-2026_19-09-06.jpg"
+                },
+                {
+                  "nome": "TRAVE 1 - CAMPO GRANDE_07-12-2026_19-17-13.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/07-12-2026/19h/TRAVE 1 - CAMPO GRANDE_07-12-2026_19-17-13.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/07-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_07-12-2026_19-17-13.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/07-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_07-12-2026_19-17-13.jpg"
                 }
               ]
             }
@@ -18165,6 +18183,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/15h/QUADRA_07-12-2026_15-15-46.jpg"
                 }
               ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_19-16-23.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/07-12-2026/19h/QUADRA_07-12-2026_19-16-23.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/19h/QUADRA_07-12-2026_19-16-23.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/19h/QUADRA_07-12-2026_19-16-23.jpg"
+                }
+              ]
             }
           }
         }
@@ -20075,6 +20103,18 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/05-12-2026/11h/QUADRA_05-12-2026_11-34-45.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/05-12-2026/11h/QUADRA_05-12-2026_11-34-45.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/05-12-2026/11h/QUADRA_05-12-2026_11-34-45.jpg"
+                }
+              ]
+            }
+          },
+          "07-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_19-14-23.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/07-12-2026/19h/QUADRA_07-12-2026_19-14-23.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/07-12-2026/19h/QUADRA_07-12-2026_19-14-23.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/07-12-2026/19h/QUADRA_07-12-2026_19-14-23.jpg"
                 }
               ]
             }
