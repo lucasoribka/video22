@@ -2369,6 +2369,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/15h/QUADRA_07-12-2026_15-41-39.jpg"
                 }
               ]
+            },
+            "16h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_16-24-23.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/07-12-2026/16h/QUADRA_07-12-2026_16-24-23.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/16h/QUADRA_07-12-2026_16-24-23.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/16h/QUADRA_07-12-2026_16-24-23.jpg"
+                }
+              ]
             }
           },
           "30-11-2026": {
@@ -21247,6 +21257,12 @@
                   "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 1/07-12-2026/16h/QUADRA_07-12-2026_16-14-48.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%201/07-12-2026/16h/QUADRA_07-12-2026_16-14-48.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%201/07-12-2026/16h/QUADRA_07-12-2026_16-14-48.jpg"
+                },
+                {
+                  "nome": "QUADRA_07-12-2026_16-22-13.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 1/07-12-2026/16h/QUADRA_07-12-2026_16-22-13.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%201/07-12-2026/16h/QUADRA_07-12-2026_16-22-13.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%201/07-12-2026/16h/QUADRA_07-12-2026_16-22-13.jpg"
                 }
               ]
             }
