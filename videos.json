@@ -17985,6 +17985,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/14h/QUADRA_07-12-2026_14-03-44.jpg"
                 }
               ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_15-15-46.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/07-12-2026/15h/QUADRA_07-12-2026_15-15-46.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/15h/QUADRA_07-12-2026_15-15-46.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/07-12-2026/15h/QUADRA_07-12-2026_15-15-46.jpg"
+                }
+              ]
             }
           }
         }
@@ -18707,6 +18717,18 @@
                   "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 2/06-12-2026/16h/QUADRA_06-12-2026_16-40-07.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/06-12-2026/16h/QUADRA_06-12-2026_16-40-07.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/06-12-2026/16h/QUADRA_06-12-2026_16-40-07.jpg"
+                }
+              ]
+            }
+          },
+          "07-12-2026": {
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_15-13-03.mp4",
+                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 2/07-12-2026/15h/QUADRA_07-12-2026_15-13-03.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/07-12-2026/15h/QUADRA_07-12-2026_15-13-03.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/07-12-2026/15h/QUADRA_07-12-2026_15-13-03.jpg"
                 }
               ]
             }
