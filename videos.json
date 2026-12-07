@@ -2395,6 +2395,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/17h/QUADRA_07-12-2026_17-48-51.jpg"
                 }
               ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_18-31-07.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/07-12-2026/18h/QUADRA_07-12-2026_18-31-07.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/18h/QUADRA_07-12-2026_18-31-07.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/07-12-2026/18h/QUADRA_07-12-2026_18-31-07.jpg"
+                }
+              ]
             }
           },
           "30-11-2026": {
@@ -22701,6 +22711,18 @@
                   "path": "/SC/MAFRA-SC/TW PADEL/QUADRA SUSIN/06-12-2026/15h/QUADRA_06-12-2026_15-20-16.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20SUSIN/06-12-2026/15h/QUADRA_06-12-2026_15-20-16.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20SUSIN/06-12-2026/15h/QUADRA_06-12-2026_15-20-16.jpg"
+                }
+              ]
+            }
+          },
+          "07-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_07-12-2026_18-26-49.mp4",
+                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA SUSIN/07-12-2026/18h/QUADRA_07-12-2026_18-26-49.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20SUSIN/07-12-2026/18h/QUADRA_07-12-2026_18-26-49.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20SUSIN/07-12-2026/18h/QUADRA_07-12-2026_18-26-49.jpg"
                 }
               ]
             }
