@@ -5177,6 +5177,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/09-12-2026/19h/QUADRA_09-12-2026_19-49-21.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_09-12-2026_20-06-40.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-06-40.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-06-40.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-06-40.jpg"
+                }
+              ]
             }
           }
         }
@@ -5975,6 +5985,18 @@
                   "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/08-12-2026/20h/QUADRA_08-12-2026_20-58-29.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/08-12-2026/20h/QUADRA_08-12-2026_20-58-29.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/08-12-2026/20h/QUADRA_08-12-2026_20-58-29.jpg"
+                }
+              ]
+            }
+          },
+          "09-12-2026": {
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_09-12-2026_20-08-00.mp4",
+                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/09-12-2026/20h/QUADRA_09-12-2026_20-08-00.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/09-12-2026/20h/QUADRA_09-12-2026_20-08-00.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/09-12-2026/20h/QUADRA_09-12-2026_20-08-00.jpg"
                 }
               ]
             }
@@ -23995,6 +24017,12 @@
                   "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-04-05.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-04-05.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-04-05.jpg"
+                },
+                {
+                  "nome": "QUADRA_09-12-2026_20-05-58.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-05-58.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-05-58.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/09-12-2026/20h/QUADRA_09-12-2026_20-05-58.jpg"
                 }
               ]
             }
