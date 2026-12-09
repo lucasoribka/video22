@@ -6011,6 +6011,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/09-12-2026/09h/QUADRA_09-12-2026_09-14-00.jpg"
                 }
               ]
+            },
+            "16h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_09-12-2026_16-19-25.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/09-12-2026/16h/QUADRA_09-12-2026_16-19-25.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/09-12-2026/16h/QUADRA_09-12-2026_16-19-25.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/09-12-2026/16h/QUADRA_09-12-2026_16-19-25.jpg"
+                }
+              ]
             }
           }
         }
@@ -12115,6 +12125,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/09-12-2026/10h/PADEL%202_09-12-2026_10-57-04.jpg"
                 }
               ]
+            },
+            "16h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 2_09-12-2026_16-21-21.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 2/09-12-2026/16h/PADEL 2_09-12-2026_16-21-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/09-12-2026/16h/PADEL%202_09-12-2026_16-21-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/09-12-2026/16h/PADEL%202_09-12-2026_16-21-21.jpg"
+                }
+              ]
             }
           }
         },
@@ -12199,6 +12219,16 @@
                   "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/09-12-2026/11h/PADEL 3_09-12-2026_11-57-54.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/09-12-2026/11h/PADEL%203_09-12-2026_11-57-54.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/09-12-2026/11h/PADEL%203_09-12-2026_11-57-54.jpg"
+                }
+              ]
+            },
+            "16h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 3_09-12-2026_16-21-31.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/09-12-2026/16h/PADEL 3_09-12-2026_16-21-31.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/09-12-2026/16h/PADEL%203_09-12-2026_16-21-31.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/09-12-2026/16h/PADEL%203_09-12-2026_16-21-31.jpg"
                 }
               ]
             }
