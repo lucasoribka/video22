@@ -1129,6 +1129,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/20h/QUADRA_09-12-2026_20-32-09.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/20h/QUADRA_09-12-2026_20-32-09.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/20h/QUADRA_09-12-2026_20-32-09.jpg"
+                },
+                {
+                  "nome": "QUADRA_09-12-2026_20-33-31.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/20h/QUADRA_09-12-2026_20-33-31.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/20h/QUADRA_09-12-2026_20-33-31.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/20h/QUADRA_09-12-2026_20-33-31.jpg"
                 }
               ]
             }
@@ -17189,6 +17195,16 @@
                   "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/QUADRA 2/09-12-2026/08h/QUADRA_09-12-2026_08-24-00.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/QUADRA%202/09-12-2026/08h/QUADRA_09-12-2026_08-24-00.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/QUADRA%202/09-12-2026/08h/QUADRA_09-12-2026_08-24-00.jpg"
+                }
+              ]
+            },
+            "09h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_09-12-2026_09-30-41.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/QUADRA 2/09-12-2026/09h/QUADRA_09-12-2026_09-30-41.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/QUADRA%202/09-12-2026/09h/QUADRA_09-12-2026_09-30-41.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/QUADRA%202/09-12-2026/09h/QUADRA_09-12-2026_09-30-41.jpg"
                 }
               ]
             }
