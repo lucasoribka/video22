@@ -1229,6 +1229,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/21h/QUADRA_09-12-2026_21-00-06.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-00-06.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-00-06.jpg"
+                },
+                {
+                  "nome": "QUADRA_09-12-2026_21-02-51.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/21h/QUADRA_09-12-2026_21-02-51.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-02-51.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-02-51.jpg"
                 }
               ]
             }
@@ -14401,6 +14407,16 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 3/09-12-2026/09h/QUADRA 3_09-12-2026_09-56-12.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%203/09-12-2026/09h/QUADRA%203_09-12-2026_09-56-12.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%203/09-12-2026/09h/QUADRA%203_09-12-2026_09-56-12.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 3_09-12-2026_20-59-00.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 3/09-12-2026/20h/QUADRA 3_09-12-2026_20-59-00.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%203/09-12-2026/20h/QUADRA%203_09-12-2026_20-59-00.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%203/09-12-2026/20h/QUADRA%203_09-12-2026_20-59-00.jpg"
                 }
               ]
             }
