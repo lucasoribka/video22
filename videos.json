@@ -1289,6 +1289,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/21h/QUADRA_09-12-2026_21-31-14.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-31-14.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-31-14.jpg"
+                },
+                {
+                  "nome": "QUADRA_09-12-2026_21-34-04.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/09-12-2026/21h/QUADRA_09-12-2026_21-34-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-34-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/09-12-2026/21h/QUADRA_09-12-2026_21-34-04.jpg"
                 }
               ]
             }
@@ -12833,6 +12839,16 @@
                   "path": "/RS/XANGRILÁ/ATL PADEL/QUADRA 2/09-12-2026/17h/QUADRA_09-12-2026_17-46-50.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/09-12-2026/17h/QUADRA_09-12-2026_17-46-50.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/09-12-2026/17h/QUADRA_09-12-2026_17-46-50.jpg"
+                }
+              ]
+            },
+            "21h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_09-12-2026_21-29-32.mp4",
+                  "path": "/RS/XANGRILÁ/ATL PADEL/QUADRA 2/09-12-2026/21h/QUADRA_09-12-2026_21-29-32.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/09-12-2026/21h/QUADRA_09-12-2026_21-29-32.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/09-12-2026/21h/QUADRA_09-12-2026_21-29-32.jpg"
                 }
               ]
             }
