@@ -1500,6 +1500,18 @@
                 }
               ]
             }
+          },
+          "10-12-2026": {
+            "08h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_10-12-2026_08-45-18.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/10-12-2026/08h/QUADRA_10-12-2026_08-45-18.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/10-12-2026/08h/QUADRA_10-12-2026_08-45-18.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/10-12-2026/08h/QUADRA_10-12-2026_08-45-18.jpg"
+                }
+              ]
+            }
           }
         },
         "QUADRA 2": {
@@ -5987,6 +5999,16 @@
                   "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/10-12-2026/06h/QUADRA_10-12-2026_06-14-05.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/10-12-2026/06h/QUADRA_10-12-2026_06-14-05.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/10-12-2026/06h/QUADRA_10-12-2026_06-14-05.jpg"
+                }
+              ]
+            },
+            "08h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_10-12-2026_08-41-14.mp4",
+                  "path": "/PR/RIO NEGRO-PR/CENTRAL ARENA/QUADRA/10-12-2026/08h/QUADRA_10-12-2026_08-41-14.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/10-12-2026/08h/QUADRA_10-12-2026_08-41-14.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/CENTRAL%20ARENA/QUADRA/10-12-2026/08h/QUADRA_10-12-2026_08-41-14.jpg"
                 }
               ]
             }
