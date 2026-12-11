@@ -2027,6 +2027,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/11-12-2026/19h/QUADRA_11-12-2026_19-01-35.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/11-12-2026/19h/QUADRA_11-12-2026_19-01-35.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/11-12-2026/19h/QUADRA_11-12-2026_19-01-35.jpg"
+                },
+                {
+                  "nome": "QUADRA_11-12-2026_19-04-17.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/11-12-2026/19h/QUADRA_11-12-2026_19-04-17.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/11-12-2026/19h/QUADRA_11-12-2026_19-04-17.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/11-12-2026/19h/QUADRA_11-12-2026_19-04-17.jpg"
                 }
               ]
             }
@@ -13527,6 +13533,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/11-12-2026/18h/QUADRA%201_11-12-2026_18-33-05.jpg"
                 }
               ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 1_11-12-2026_19-00-54.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/11-12-2026/19h/QUADRA 1_11-12-2026_19-00-54.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/11-12-2026/19h/QUADRA%201_11-12-2026_19-00-54.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/11-12-2026/19h/QUADRA%201_11-12-2026_19-00-54.jpg"
+                }
+              ]
             }
           }
         },
@@ -19015,6 +19031,12 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/11-12-2026/18h/QUADRA_11-12-2026_18-51-20.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/11-12-2026/18h/QUADRA_11-12-2026_18-51-20.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/11-12-2026/18h/QUADRA_11-12-2026_18-51-20.jpg"
+                },
+                {
+                  "nome": "QUADRA_11-12-2026_18-59-04.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/11-12-2026/18h/QUADRA_11-12-2026_18-59-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/11-12-2026/18h/QUADRA_11-12-2026_18-59-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/11-12-2026/18h/QUADRA_11-12-2026_18-59-04.jpg"
                 }
               ]
             }
