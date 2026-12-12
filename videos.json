@@ -2201,6 +2201,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/12-12-2026/09h/QUADRA_12-12-2026_09-02-08.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-02-08.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-02-08.jpg"
+                },
+                {
+                  "nome": "QUADRA_12-12-2026_09-05-19.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/12-12-2026/09h/QUADRA_12-12-2026_09-05-19.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-05-19.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-05-19.jpg"
                 }
               ]
             }
@@ -18075,6 +18081,16 @@
                   "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/12-12-2026/08h/QUADRA_12-12-2026_08-26-35.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/12-12-2026/08h/QUADRA_12-12-2026_08-26-35.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/12-12-2026/08h/QUADRA_12-12-2026_08-26-35.jpg"
+                }
+              ]
+            },
+            "09h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_12-12-2026_09-00-56.mp4",
+                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/12-12-2026/09h/QUADRA_12-12-2026_09-00-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-00-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/12-12-2026/09h/QUADRA_12-12-2026_09-00-56.jpg"
                 }
               ]
             }
