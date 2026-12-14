@@ -5897,6 +5897,18 @@
                   "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-57-20.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-57-20.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-57-20.jpg"
+                },
+                {
+                  "nome": "QUADRA_14-12-2026_17-58-56.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-58-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-58-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-58-56.jpg"
+                },
+                {
+                  "nome": "QUADRA_14-12-2026_17-59-27.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-59-27.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-59-27.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/14-12-2026/17h/QUADRA_14-12-2026_17-59-27.jpg"
                 }
               ]
             }
@@ -11303,6 +11315,18 @@
                   "path": "/RS/PASSO FUNDO/ROCKET/PADEL 1/12-12-2026/18h/PADEL 1_12-12-2026_18-00-18.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/12-12-2026/18h/PADEL%201_12-12-2026_18-00-18.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/12-12-2026/18h/PADEL%201_12-12-2026_18-00-18.jpg"
+                }
+              ]
+            }
+          },
+          "14-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 1_14-12-2026_18-02-21.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 1/14-12-2026/18h/PADEL 1_14-12-2026_18-02-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/14-12-2026/18h/PADEL%201_14-12-2026_18-02-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/14-12-2026/18h/PADEL%201_14-12-2026_18-02-21.jpg"
                 }
               ]
             }
@@ -17599,6 +17623,16 @@
                   "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/14-12-2026/15h/QUADRA_14-12-2026_15-32-39.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/14-12-2026/15h/QUADRA_14-12-2026_15-32-39.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/14-12-2026/15h/QUADRA_14-12-2026_15-32-39.jpg"
+                }
+              ]
+            },
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_14-12-2026_17-59-02.mp4",
+                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/14-12-2026/17h/QUADRA_14-12-2026_17-59-02.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/14-12-2026/17h/QUADRA_14-12-2026_17-59-02.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/14-12-2026/17h/QUADRA_14-12-2026_17-59-02.jpg"
                 }
               ]
             }
