@@ -1955,6 +1955,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/14-12-2026/19h/QUADRA_14-12-2026_19-50-14.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/14-12-2026/19h/QUADRA_14-12-2026_19-50-14.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/14-12-2026/19h/QUADRA_14-12-2026_19-50-14.jpg"
+                },
+                {
+                  "nome": "QUADRA_14-12-2026_19-52-08.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/14-12-2026/19h/QUADRA_14-12-2026_19-52-08.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/14-12-2026/19h/QUADRA_14-12-2026_19-52-08.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/14-12-2026/19h/QUADRA_14-12-2026_19-52-08.jpg"
                 }
               ]
             }
@@ -6984,6 +6990,18 @@
                 }
               ]
             }
+          },
+          "14-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_14-12-2026_19-48-33.mp4",
+                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/14-12-2026/19h/QUADRA_14-12-2026_19-48-33.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/14-12-2026/19h/QUADRA_14-12-2026_19-48-33.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/14-12-2026/19h/QUADRA_14-12-2026_19-48-33.jpg"
+                }
+              ]
+            }
           }
         },
         "TRAVE 2": {
@@ -8143,6 +8161,12 @@
                   "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/14-12-2026/19h/QUADRA_14-12-2026_19-45-15.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/14-12-2026/19h/QUADRA_14-12-2026_19-45-15.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/14-12-2026/19h/QUADRA_14-12-2026_19-45-15.jpg"
+                },
+                {
+                  "nome": "QUADRA_14-12-2026_19-47-50.mp4",
+                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/14-12-2026/19h/QUADRA_14-12-2026_19-47-50.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/14-12-2026/19h/QUADRA_14-12-2026_19-47-50.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/14-12-2026/19h/QUADRA_14-12-2026_19-47-50.jpg"
                 }
               ]
             }
@@ -14047,6 +14071,18 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/13-12-2026/18h/QUADRA 1_13-12-2026_18-33-56.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/13-12-2026/18h/QUADRA%201_13-12-2026_18-33-56.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/13-12-2026/18h/QUADRA%201_13-12-2026_18-33-56.jpg"
+                }
+              ]
+            }
+          },
+          "14-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 1_14-12-2026_19-49-26.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/14-12-2026/19h/QUADRA 1_14-12-2026_19-49-26.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/14-12-2026/19h/QUADRA%201_14-12-2026_19-49-26.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/14-12-2026/19h/QUADRA%201_14-12-2026_19-49-26.jpg"
                 }
               ]
             }
