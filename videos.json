@@ -11353,6 +11353,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/15-12-2026/10h/PADEL%203_15-12-2026_10-49-09.jpg"
                 }
               ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 3_15-12-2026_15-31-56.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/15-12-2026/15h/PADEL 3_15-12-2026_15-31-56.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/15-12-2026/15h/PADEL%203_15-12-2026_15-31-56.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/15-12-2026/15h/PADEL%203_15-12-2026_15-31-56.jpg"
+                }
+              ]
             }
           }
         }
@@ -20121,6 +20131,18 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/14-12-2026/18h/QUADRA_14-12-2026_18-45-13.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/14-12-2026/18h/QUADRA_14-12-2026_18-45-13.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/14-12-2026/18h/QUADRA_14-12-2026_18-45-13.jpg"
+                }
+              ]
+            }
+          },
+          "15-12-2026": {
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_15-12-2026_15-31-02.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/15-12-2026/15h/QUADRA_15-12-2026_15-31-02.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/15-12-2026/15h/QUADRA_15-12-2026_15-31-02.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/15-12-2026/15h/QUADRA_15-12-2026_15-31-02.jpg"
                 }
               ]
             }
