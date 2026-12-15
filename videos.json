@@ -8005,6 +8005,12 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Bclar/15-12-2026/18h/Quadra Bclar_15-12-2026_18-29-15.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/15-12-2026/18h/Quadra%20Bclar_15-12-2026_18-29-15.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/15-12-2026/18h/Quadra%20Bclar_15-12-2026_18-29-15.jpg"
+                },
+                {
+                  "nome": "Quadra Bclar_15-12-2026_18-31-53.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Bclar/15-12-2026/18h/Quadra Bclar_15-12-2026_18-31-53.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/15-12-2026/18h/Quadra%20Bclar_15-12-2026_18-31-53.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/15-12-2026/18h/Quadra%20Bclar_15-12-2026_18-31-53.jpg"
                 }
               ]
             }
@@ -13164,6 +13170,18 @@
                 }
               ]
             }
+          },
+          "15-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 1_15-12-2026_18-25-26.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 1/15-12-2026/18h/QUADRA 1_15-12-2026_18-25-26.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/15-12-2026/18h/QUADRA%201_15-12-2026_18-25-26.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%201/15-12-2026/18h/QUADRA%201_15-12-2026_18-25-26.jpg"
+                }
+              ]
+            }
           }
         },
         "QUADRA 2": {
@@ -18225,6 +18243,18 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 1/14-12-2026/21h/QUADRA_14-12-2026_21-46-55.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/14-12-2026/21h/QUADRA_14-12-2026_21-46-55.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/14-12-2026/21h/QUADRA_14-12-2026_21-46-55.jpg"
+                }
+              ]
+            }
+          },
+          "15-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_15-12-2026_18-30-21.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 1/15-12-2026/18h/QUADRA_15-12-2026_18-30-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/15-12-2026/18h/QUADRA_15-12-2026_18-30-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/15-12-2026/18h/QUADRA_15-12-2026_18-30-21.jpg"
                 }
               ]
             }
