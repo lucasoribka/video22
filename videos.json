@@ -7265,6 +7265,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%202/15-12-2026/19h/QUADRA_15-12-2026_19-57-28.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_15-12-2026_20-52-21.mp4",
+                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 2/15-12-2026/20h/QUADRA_15-12-2026_20-52-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%202/15-12-2026/20h/QUADRA_15-12-2026_20-52-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%202/15-12-2026/20h/QUADRA_15-12-2026_20-52-21.jpg"
+                }
+              ]
             }
           }
         }
@@ -12732,6 +12742,18 @@
                 }
               ]
             }
+          },
+          "15-12-2026": {
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 1 - BAR_15-12-2026_20-52-15.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - BAR/15-12-2026/20h/TRAVE 1 - BAR_15-12-2026_20-52-15.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/15-12-2026/20h/TRAVE%201%20-%20BAR_15-12-2026_20-52-15.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/15-12-2026/20h/TRAVE%201%20-%20BAR_15-12-2026_20-52-15.jpg"
+                }
+              ]
+            }
           }
         },
         "TRAVE 1 - CAMPO GRANDE": {
@@ -13215,6 +13237,18 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - RUA/14-12-2026/19h/TRAVE 2 - RUA_14-12-2026_19-46-03.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20RUA/14-12-2026/19h/TRAVE%202%20-%20RUA_14-12-2026_19-46-03.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20RUA/14-12-2026/19h/TRAVE%202%20-%20RUA_14-12-2026_19-46-03.jpg"
+                }
+              ]
+            }
+          },
+          "15-12-2026": {
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 2 - RUA_15-12-2026_20-52-44.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 2 - RUA/15-12-2026/20h/TRAVE 2 - RUA_15-12-2026_20-52-44.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20RUA/15-12-2026/20h/TRAVE%202%20-%20RUA_15-12-2026_20-52-44.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%202%20-%20RUA/15-12-2026/20h/TRAVE%202%20-%20RUA_15-12-2026_20-52-44.jpg"
                 }
               ]
             }
@@ -19851,6 +19885,12 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/15-12-2026/20h/QUADRA_15-12-2026_20-47-13.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/15-12-2026/20h/QUADRA_15-12-2026_20-47-13.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/15-12-2026/20h/QUADRA_15-12-2026_20-47-13.jpg"
+                },
+                {
+                  "nome": "QUADRA_15-12-2026_20-50-23.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 3/15-12-2026/20h/QUADRA_15-12-2026_20-50-23.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/15-12-2026/20h/QUADRA_15-12-2026_20-50-23.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%203/15-12-2026/20h/QUADRA_15-12-2026_20-50-23.jpg"
                 }
               ]
             }
@@ -22137,6 +22177,12 @@
                   "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 3/15-12-2026/20h/QUADRA_15-12-2026_20-09-41.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/15-12-2026/20h/QUADRA_15-12-2026_20-09-41.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/15-12-2026/20h/QUADRA_15-12-2026_20-09-41.jpg"
+                },
+                {
+                  "nome": "QUADRA_15-12-2026_20-51-51.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 3/15-12-2026/20h/QUADRA_15-12-2026_20-51-51.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/15-12-2026/20h/QUADRA_15-12-2026_20-51-51.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%203/15-12-2026/20h/QUADRA_15-12-2026_20-51-51.jpg"
                 }
               ]
             }
@@ -24583,6 +24629,12 @@
                   "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-47-37.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-47-37.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-47-37.jpg"
+                },
+                {
+                  "nome": "QUADRA_15-12-2026_20-51-36.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-51-36.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-51-36.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/15-12-2026/20h/QUADRA_15-12-2026_20-51-36.jpg"
                 }
               ]
             }
