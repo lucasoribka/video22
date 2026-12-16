@@ -13147,6 +13147,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/16-12-2026/18h/TRAVE%201%20-%20CAMPO%20GRANDE_16-12-2026_18-51-13.jpg"
                 }
               ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 1 - CAMPO GRANDE_16-12-2026_19-03-31.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - CAMPO GRANDE/16-12-2026/19h/TRAVE 1 - CAMPO GRANDE_16-12-2026_19-03-31.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/16-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_16-12-2026_19-03-31.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20CAMPO%20GRANDE/16-12-2026/19h/TRAVE%201%20-%20CAMPO%20GRANDE_16-12-2026_19-03-31.jpg"
+                }
+              ]
             }
           }
         },
@@ -13722,6 +13732,18 @@
                 }
               ]
             }
+          },
+          "16-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 3 - ESTACIONAMENTO_16-12-2026_19-03-04.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 3 - ESTACIONAMENTO/16-12-2026/19h/TRAVE 3 - ESTACIONAMENTO_16-12-2026_19-03-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/16-12-2026/19h/TRAVE%203%20-%20ESTACIONAMENTO_16-12-2026_19-03-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/16-12-2026/19h/TRAVE%203%20-%20ESTACIONAMENTO_16-12-2026_19-03-04.jpg"
+                }
+              ]
+            }
           }
         },
         "TRAVE 4 - PORTÃO": {
@@ -13939,6 +13961,18 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/15-12-2026/20h/TRAVE 4 - PORTÃO_15-12-2026_20-59-16.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/15-12-2026/20h/TRAVE%204%20-%20PORTÃO_15-12-2026_20-59-16.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/15-12-2026/20h/TRAVE%204%20-%20PORTÃO_15-12-2026_20-59-16.jpg"
+                }
+              ]
+            }
+          },
+          "16-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 4 - PORTÃO_16-12-2026_19-02-38.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/16-12-2026/19h/TRAVE 4 - PORTÃO_16-12-2026_19-02-38.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/16-12-2026/19h/TRAVE%204%20-%20PORTÃO_16-12-2026_19-02-38.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/16-12-2026/19h/TRAVE%204%20-%20PORTÃO_16-12-2026_19-02-38.jpg"
                 }
               ]
             }
@@ -24721,6 +24755,16 @@
                   "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/18h/QUADRA_16-12-2026_18-56-19.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/18h/QUADRA_16-12-2026_18-56-19.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/18h/QUADRA_16-12-2026_18-56-19.jpg"
+                }
+              ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_16-12-2026_19-00-39.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/19h/QUADRA_16-12-2026_19-00-39.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/19h/QUADRA_16-12-2026_19-00-39.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/19h/QUADRA_16-12-2026_19-00-39.jpg"
                 }
               ]
             }
