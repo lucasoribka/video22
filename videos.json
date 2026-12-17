@@ -1749,6 +1749,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/17-12-2026/19h/QUADRA_17-12-2026_19-18-48.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-18-48.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-18-48.jpg"
+                },
+                {
+                  "nome": "QUADRA_17-12-2026_19-20-03.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/17-12-2026/19h/QUADRA_17-12-2026_19-20-03.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-20-03.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-20-03.jpg"
                 }
               ]
             }
@@ -8653,6 +8659,16 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/17-12-2026/18h/Quadra Tri Hoteis_17-12-2026_18-50-23.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/18h/Quadra%20Tri%20Hoteis_17-12-2026_18-50-23.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/18h/Quadra%20Tri%20Hoteis_17-12-2026_18-50-23.jpg"
+                }
+              ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "Quadra Tri Hoteis_17-12-2026_19-17-04.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/17-12-2026/19h/Quadra Tri Hoteis_17-12-2026_19-17-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/19h/Quadra%20Tri%20Hoteis_17-12-2026_19-17-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/19h/Quadra%20Tri%20Hoteis_17-12-2026_19-17-04.jpg"
                 }
               ]
             }
@@ -23901,6 +23917,18 @@
                   "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 1/15-12-2026/19h/QUADRA_15-12-2026_19-56-03.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%201/15-12-2026/19h/QUADRA_15-12-2026_19-56-03.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%201/15-12-2026/19h/QUADRA_15-12-2026_19-56-03.jpg"
+                }
+              ]
+            }
+          },
+          "17-12-2026": {
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_19-16-10.mp4",
+                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 1/17-12-2026/19h/QUADRA_17-12-2026_19-16-10.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%201/17-12-2026/19h/QUADRA_17-12-2026_19-16-10.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%201/17-12-2026/19h/QUADRA_17-12-2026_19-16-10.jpg"
                 }
               ]
             }
