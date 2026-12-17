@@ -1717,6 +1717,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/10h/QUADRA_17-12-2026_10-19-49.jpg"
                 }
               ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_19-00-51.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/17-12-2026/19h/QUADRA_17-12-2026_19-00-51.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-00-51.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/19h/QUADRA_17-12-2026_19-00-51.jpg"
+                }
+              ]
             }
           }
         },
@@ -18415,6 +18425,12 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 1/17-12-2026/18h/QUADRA_17-12-2026_18-15-27.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/17-12-2026/18h/QUADRA_17-12-2026_18-15-27.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/17-12-2026/18h/QUADRA_17-12-2026_18-15-27.jpg"
+                },
+                {
+                  "nome": "QUADRA_17-12-2026_18-56-54.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/AREIA 1/17-12-2026/18h/QUADRA_17-12-2026_18-56-54.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/17-12-2026/18h/QUADRA_17-12-2026_18-56-54.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/AREIA%201/17-12-2026/18h/QUADRA_17-12-2026_18-56-54.jpg"
                 }
               ]
             }
@@ -23493,6 +23509,18 @@
                   "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/21h/QUADRA_16-12-2026_21-26-49.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/21h/QUADRA_16-12-2026_21-26-49.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/16-12-2026/21h/QUADRA_16-12-2026_21-26-49.jpg"
+                }
+              ]
+            }
+          },
+          "17-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_18-56-41.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/17-12-2026/18h/QUADRA_17-12-2026_18-56-41.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/17-12-2026/18h/QUADRA_17-12-2026_18-56-41.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/17-12-2026/18h/QUADRA_17-12-2026_18-56-41.jpg"
                 }
               ]
             }
