@@ -1999,6 +1999,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/17-12-2026/20h/QUADRA_17-12-2026_20-20-59.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/20h/QUADRA_17-12-2026_20-20-59.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/20h/QUADRA_17-12-2026_20-20-59.jpg"
+                },
+                {
+                  "nome": "QUADRA_17-12-2026_20-23-27.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 1/17-12-2026/20h/QUADRA_17-12-2026_20-23-27.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/20h/QUADRA_17-12-2026_20-23-27.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%201/17-12-2026/20h/QUADRA_17-12-2026_20-23-27.jpg"
                 }
               ]
             }
@@ -6309,6 +6315,12 @@
                   "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-05-23.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-05-23.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-05-23.jpg"
+                },
+                {
+                  "nome": "QUADRA_17-12-2026_20-17-22.mp4",
+                  "path": "/PR/RIO NEGRO-PR/ARENA MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-17-22.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-17-22.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/ARENA%20MAIDL/QUADRA/17-12-2026/20h/QUADRA_17-12-2026_20-17-22.jpg"
                 }
               ]
             }
@@ -9019,6 +9031,16 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/17-12-2026/19h/Quadra Tri Hoteis_17-12-2026_19-59-27.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/19h/Quadra%20Tri%20Hoteis_17-12-2026_19-59-27.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/19h/Quadra%20Tri%20Hoteis_17-12-2026_19-59-27.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "Quadra Tri Hoteis_17-12-2026_20-19-16.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/17-12-2026/20h/Quadra Tri Hoteis_17-12-2026_20-19-16.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/20h/Quadra%20Tri%20Hoteis_17-12-2026_20-19-16.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/17-12-2026/20h/Quadra%20Tri%20Hoteis_17-12-2026_20-19-16.jpg"
                 }
               ]
             }
@@ -12646,6 +12668,18 @@
                 }
               ]
             }
+          },
+          "17-12-2026": {
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 1 - BAR_17-12-2026_20-20-05.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 1 - BAR/17-12-2026/20h/TRAVE 1 - BAR_17-12-2026_20-20-05.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/17-12-2026/20h/TRAVE%201%20-%20BAR_17-12-2026_20-20-05.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%201%20-%20BAR/17-12-2026/20h/TRAVE%201%20-%20BAR_17-12-2026_20-20-05.jpg"
+                }
+              ]
+            }
           }
         },
         "TRAVE 1 - CAMPO GRANDE": {
@@ -13449,6 +13483,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/17-12-2026/15h/TRAVE%203%20-%20ESTACIONAMENTO_17-12-2026_15-45-35.jpg"
                 }
               ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 3 - ESTACIONAMENTO_17-12-2026_20-19-38.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 3 - ESTACIONAMENTO/17-12-2026/20h/TRAVE 3 - ESTACIONAMENTO_17-12-2026_20-19-38.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/17-12-2026/20h/TRAVE%203%20-%20ESTACIONAMENTO_17-12-2026_20-19-38.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%203%20-%20ESTACIONAMENTO/17-12-2026/20h/TRAVE%203%20-%20ESTACIONAMENTO_17-12-2026_20-19-38.jpg"
+                }
+              ]
             }
           }
         },
@@ -13635,6 +13679,16 @@
                   "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/17-12-2026/15h/TRAVE 4 - PORTÃO_17-12-2026_15-46-01.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/17-12-2026/15h/TRAVE%204%20-%20PORTÃO_17-12-2026_15-46-01.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/17-12-2026/15h/TRAVE%204%20-%20PORTÃO_17-12-2026_15-46-01.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "TRAVE 4 - PORTÃO_17-12-2026_20-19-12.mp4",
+                  "path": "/SC/BRUSQUE/CAMPO DO HELINHO/TRAVE 4 - PORTÃO/17-12-2026/20h/TRAVE 4 - PORTÃO_17-12-2026_20-19-12.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/17-12-2026/20h/TRAVE%204%20-%20PORTÃO_17-12-2026_20-19-12.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/BRUSQUE/CAMPO%20DO%20HELINHO/TRAVE%204%20-%20PORTÃO/17-12-2026/20h/TRAVE%204%20-%20PORTÃO_17-12-2026_20-19-12.jpg"
                 }
               ]
             }
@@ -18467,6 +18521,16 @@
                   "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 2/17-12-2026/09h/QUADRA_17-12-2026_09-34-08.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/17-12-2026/09h/QUADRA_17-12-2026_09-34-08.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/17-12-2026/09h/QUADRA_17-12-2026_09-34-08.jpg"
+                }
+              ]
+            },
+            "20h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_20-18-46.mp4",
+                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 2/17-12-2026/20h/QUADRA_17-12-2026_20-18-46.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/17-12-2026/20h/QUADRA_17-12-2026_20-18-46.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%202/17-12-2026/20h/QUADRA_17-12-2026_20-18-46.jpg"
                 }
               ]
             }
