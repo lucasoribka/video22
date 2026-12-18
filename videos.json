@@ -11999,6 +11999,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/17-12-2026/21h/PADEL%201_17-12-2026_21-59-04.jpg"
                 }
               ]
+            },
+            "22h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 1_17-12-2026_22-09-10.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 1/17-12-2026/22h/PADEL 1_17-12-2026_22-09-10.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/17-12-2026/22h/PADEL%201_17-12-2026_22-09-10.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/17-12-2026/22h/PADEL%201_17-12-2026_22-09-10.jpg"
+                }
+              ]
             }
           }
         },
@@ -18282,6 +18292,24 @@
                 }
               ]
             }
+          },
+          "17-12-2026": {
+            "22h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_22-10-33.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/17-12-2026/22h/QUADRA_17-12-2026_22-10-33.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/17-12-2026/22h/QUADRA_17-12-2026_22-10-33.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/17-12-2026/22h/QUADRA_17-12-2026_22-10-33.jpg"
+                },
+                {
+                  "nome": "QUADRA_17-12-2026_22-11-10.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/17-12-2026/22h/QUADRA_17-12-2026_22-11-10.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/17-12-2026/22h/QUADRA_17-12-2026_22-11-10.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/17-12-2026/22h/QUADRA_17-12-2026_22-11-10.jpg"
+                }
+              ]
+            }
           }
         }
       },
@@ -21037,6 +21065,16 @@
                   "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 1/17-12-2026/21h/QUADRA_17-12-2026_21-58-14.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/17-12-2026/21h/QUADRA_17-12-2026_21-58-14.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/17-12-2026/21h/QUADRA_17-12-2026_21-58-14.jpg"
+                }
+              ]
+            },
+            "22h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_17-12-2026_22-08-14.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 1/17-12-2026/22h/QUADRA_17-12-2026_22-08-14.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/17-12-2026/22h/QUADRA_17-12-2026_22-08-14.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%201/17-12-2026/22h/QUADRA_17-12-2026_22-08-14.jpg"
                 }
               ]
             }
