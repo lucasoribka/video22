@@ -2747,6 +2747,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/20-12-2026/10h/QUADRA_20-12-2026_10-48-35.jpg"
                 }
               ]
+            },
+            "11h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_20-12-2026_11-31-07.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/20-12-2026/11h/QUADRA_20-12-2026_11-31-07.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/20-12-2026/11h/QUADRA_20-12-2026_11-31-07.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/20-12-2026/11h/QUADRA_20-12-2026_11-31-07.jpg"
+                }
+              ]
             }
           }
         }
@@ -6293,6 +6303,12 @@
                   "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/20-12-2026/11h/QUADRA_20-12-2026_11-19-27.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/20-12-2026/11h/QUADRA_20-12-2026_11-19-27.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/20-12-2026/11h/QUADRA_20-12-2026_11-19-27.jpg"
+                },
+                {
+                  "nome": "QUADRA_20-12-2026_11-21-31.mp4",
+                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/20-12-2026/11h/QUADRA_20-12-2026_11-21-31.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/20-12-2026/11h/QUADRA_20-12-2026_11-21-31.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/20-12-2026/11h/QUADRA_20-12-2026_11-21-31.jpg"
                 }
               ]
             }
