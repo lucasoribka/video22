@@ -2839,6 +2839,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/18h/QUADRA_21-12-2026_18-53-53.jpg"
                 }
               ]
+            },
+            "19h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_21-12-2026_19-36-17.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/21-12-2026/19h/QUADRA_21-12-2026_19-36-17.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/19h/QUADRA_21-12-2026_19-36-17.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/19h/QUADRA_21-12-2026_19-36-17.jpg"
+                }
+              ]
             }
           }
         }
@@ -4101,6 +4111,12 @@
                   "path": "/MS/CAMPO GRANDE/SANTO GOL/CAMPO 1 ESQUERDA/21-12-2026/19h/CAMPO 1 ESQUERDA_21-12-2026_19-11-10.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/CAMPO%201%20ESQUERDA/21-12-2026/19h/CAMPO%201%20ESQUERDA_21-12-2026_19-11-10.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/CAMPO%201%20ESQUERDA/21-12-2026/19h/CAMPO%201%20ESQUERDA_21-12-2026_19-11-10.jpg"
+                },
+                {
+                  "nome": "CAMPO 1 ESQUERDA_21-12-2026_19-32-24.mp4",
+                  "path": "/MS/CAMPO GRANDE/SANTO GOL/CAMPO 1 ESQUERDA/21-12-2026/19h/CAMPO 1 ESQUERDA_21-12-2026_19-32-24.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/CAMPO%201%20ESQUERDA/21-12-2026/19h/CAMPO%201%20ESQUERDA_21-12-2026_19-32-24.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/CAMPO%201%20ESQUERDA/21-12-2026/19h/CAMPO%201%20ESQUERDA_21-12-2026_19-32-24.jpg"
                 }
               ]
             }
