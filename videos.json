@@ -2777,6 +2777,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/13h/QUADRA_21-12-2026_13-56-30.jpg"
                 }
               ]
+            },
+            "14h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_21-12-2026_14-39-06.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/21-12-2026/14h/QUADRA_21-12-2026_14-39-06.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/14h/QUADRA_21-12-2026_14-39-06.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/21-12-2026/14h/QUADRA_21-12-2026_14-39-06.jpg"
+                }
+              ]
             }
           }
         }
@@ -17287,6 +17297,12 @@
                   "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/21-12-2026/14h/QUADRA_21-12-2026_14-46-31.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/21-12-2026/14h/QUADRA_21-12-2026_14-46-31.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/21-12-2026/14h/QUADRA_21-12-2026_14-46-31.jpg"
+                },
+                {
+                  "nome": "QUADRA_21-12-2026_14-49-21.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ARENA ITAIÓPOLIS/TRAVE 2/21-12-2026/14h/QUADRA_21-12-2026_14-49-21.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/21-12-2026/14h/QUADRA_21-12-2026_14-49-21.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ARENA%20ITAIÓPOLIS/TRAVE%202/21-12-2026/14h/QUADRA_21-12-2026_14-49-21.jpg"
                 }
               ]
             }
