@@ -2949,6 +2949,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/22-12-2026/14h/QUADRA_22-12-2026_14-44-22.jpg"
                 }
               ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_22-12-2026_15-26-42.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/22-12-2026/15h/QUADRA_22-12-2026_15-26-42.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/22-12-2026/15h/QUADRA_22-12-2026_15-26-42.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/22-12-2026/15h/QUADRA_22-12-2026_15-26-42.jpg"
+                }
+              ]
             }
           }
         }
@@ -12235,6 +12245,16 @@
                   "path": "/RS/XANGRILÁ/ATL PADEL/QUADRA 2/22-12-2026/11h/QUADRA_22-12-2026_11-34-25.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/22-12-2026/11h/QUADRA_22-12-2026_11-34-25.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/22-12-2026/11h/QUADRA_22-12-2026_11-34-25.jpg"
+                }
+              ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_22-12-2026_15-24-28.mp4",
+                  "path": "/RS/XANGRILÁ/ATL PADEL/QUADRA 2/22-12-2026/15h/QUADRA_22-12-2026_15-24-28.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/22-12-2026/15h/QUADRA_22-12-2026_15-24-28.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%202/22-12-2026/15h/QUADRA_22-12-2026_15-24-28.jpg"
                 }
               ]
             }
