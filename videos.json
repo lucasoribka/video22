@@ -12031,6 +12031,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%201/23-12-2026/16h/QUADRA_23-12-2026_16-21-32.jpg"
                 }
               ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_23-12-2026_18-37-04.mp4",
+                  "path": "/RS/XANGRILÁ/ATL PADEL/QUADRA 1/23-12-2026/18h/QUADRA_23-12-2026_18-37-04.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%201/23-12-2026/18h/QUADRA_23-12-2026_18-37-04.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/XANGRILÁ/ATL%20PADEL/QUADRA%201/23-12-2026/18h/QUADRA_23-12-2026_18-37-04.jpg"
+                }
+              ]
             }
           }
         },
@@ -13897,6 +13907,16 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 2/23-12-2026/11h/QUADRA 2_23-12-2026_11-22-55.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/11h/QUADRA%202_23-12-2026_11-22-55.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/11h/QUADRA%202_23-12-2026_11-22-55.jpg"
+                }
+              ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 2_23-12-2026_18-38-18.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 2/23-12-2026/18h/QUADRA 2_23-12-2026_18-38-18.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/18h/QUADRA%202_23-12-2026_18-38-18.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/18h/QUADRA%202_23-12-2026_18-38-18.jpg"
                 }
               ]
             }
