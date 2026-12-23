@@ -20397,6 +20397,22 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/22-12-2026/22h/QUADRA_22-12-2026_22-19-57.jpg"
                 }
               ]
+            },
+            "23h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_22-12-2026_23-00-49.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/22-12-2026/23h/QUADRA_22-12-2026_23-00-49.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/22-12-2026/23h/QUADRA_22-12-2026_23-00-49.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/22-12-2026/23h/QUADRA_22-12-2026_23-00-49.jpg"
+                },
+                {
+                  "nome": "QUADRA_22-12-2026_23-01-18.mp4",
+                  "path": "/SC/MAFRA-SC/JR03 - RAFINHA/TRAVE 2/22-12-2026/23h/QUADRA_22-12-2026_23-01-18.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/22-12-2026/23h/QUADRA_22-12-2026_23-01-18.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/JR03%20-%20RAFINHA/TRAVE%202/22-12-2026/23h/QUADRA_22-12-2026_23-01-18.jpg"
+                }
+              ]
             }
           }
         }
@@ -21413,6 +21429,16 @@
                   "path": "/SC/MAFRA-SC/TW PADEL/QUADRA LK/22-12-2026/22h/QUADRA_22-12-2026_22-57-19.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20LK/22-12-2026/22h/QUADRA_22-12-2026_22-57-19.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20LK/22-12-2026/22h/QUADRA_22-12-2026_22-57-19.jpg"
+                }
+              ]
+            },
+            "23h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_22-12-2026_23-01-02.mp4",
+                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA LK/22-12-2026/23h/QUADRA_22-12-2026_23-01-02.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20LK/22-12-2026/23h/QUADRA_22-12-2026_23-01-02.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20LK/22-12-2026/23h/QUADRA_22-12-2026_23-01-02.jpg"
                 }
               ]
             }
