@@ -14777,6 +14777,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%204/22-12-2026/19h/QUADRA%204_22-12-2026_19-53-58.jpg"
                 }
               ]
+            },
+            "21h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 4_22-12-2026_21-01-33.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 4/22-12-2026/21h/QUADRA 4_22-12-2026_21-01-33.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%204/22-12-2026/21h/QUADRA%204_22-12-2026_21-01-33.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%204/22-12-2026/21h/QUADRA%204_22-12-2026_21-01-33.jpg"
+                }
+              ]
             }
           }
         }
@@ -23743,6 +23753,22 @@
                   "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.jpg"
+                }
+              ]
+            },
+            "21h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_22-12-2026_21-00-19.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.jpg"
+                },
+                {
+                  "nome": "QUADRA_22-12-2026_21-00-49.mp4",
+                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.jpg"
                 }
               ]
             }
