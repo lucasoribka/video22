@@ -3121,6 +3121,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/23-12-2026/04h/QUADRA_23-12-2026_04-56-51.jpg"
                 }
               ]
+            },
+            "05h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_23-12-2026_05-38-55.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/23-12-2026/05h/QUADRA_23-12-2026_05-38-55.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/23-12-2026/05h/QUADRA_23-12-2026_05-38-55.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/23-12-2026/05h/QUADRA_23-12-2026_05-38-55.jpg"
+                }
+              ]
             }
           }
         }
