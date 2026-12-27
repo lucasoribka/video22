@@ -14301,6 +14301,12 @@
                   "path": "/SC/FLORIANÓPOLIS/CLUBE 93/QUADRA 2/27-12-2026/18h/QUADRA_27-12-2026_18-13-06.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/27-12-2026/18h/QUADRA_27-12-2026_18-13-06.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/27-12-2026/18h/QUADRA_27-12-2026_18-13-06.jpg"
+                },
+                {
+                  "nome": "QUADRA_27-12-2026_18-53-54.mp4",
+                  "path": "/SC/FLORIANÓPOLIS/CLUBE 93/QUADRA 2/27-12-2026/18h/QUADRA_27-12-2026_18-53-54.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/27-12-2026/18h/QUADRA_27-12-2026_18-53-54.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/FLORIANÓPOLIS/CLUBE%2093/QUADRA%202/27-12-2026/18h/QUADRA_27-12-2026_18-53-54.jpg"
                 }
               ]
             }
@@ -17317,6 +17323,18 @@
                   "path": "/SC/ITAIÓPOLIS/ITA PADEL/QUADRA 1/26-12-2026/17h/QUADRA_26-12-2026_17-28-21.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ITA%20PADEL/QUADRA%201/26-12-2026/17h/QUADRA_26-12-2026_17-28-21.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ITA%20PADEL/QUADRA%201/26-12-2026/17h/QUADRA_26-12-2026_17-28-21.jpg"
+                }
+              ]
+            }
+          },
+          "27-12-2026": {
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_27-12-2026_18-52-38.mp4",
+                  "path": "/SC/ITAIÓPOLIS/ITA PADEL/QUADRA 1/27-12-2026/18h/QUADRA_27-12-2026_18-52-38.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ITA%20PADEL/QUADRA%201/27-12-2026/18h/QUADRA_27-12-2026_18-52-38.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/ITAIÓPOLIS/ITA%20PADEL/QUADRA%201/27-12-2026/18h/QUADRA_27-12-2026_18-52-38.jpg"
                 }
               ]
             }
