@@ -3279,6 +3279,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/09h/QUADRA_29-12-2026_09-32-50.jpg"
                 }
               ]
+            },
+            "10h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_29-12-2026_10-15-17.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/29-12-2026/10h/QUADRA_29-12-2026_10-15-17.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/10h/QUADRA_29-12-2026_10-15-17.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/10h/QUADRA_29-12-2026_10-15-17.jpg"
+                }
+              ]
             }
           }
         }
@@ -13351,6 +13361,18 @@
                   "path": "/SC/CRICIÚMA/SPADEL/QUADRA 2/23-12-2026/19h/QUADRA 2_23-12-2026_19-02-53.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/19h/QUADRA%202_23-12-2026_19-02-53.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/23-12-2026/19h/QUADRA%202_23-12-2026_19-02-53.jpg"
+                }
+              ]
+            }
+          },
+          "29-12-2026": {
+            "10h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA 2_29-12-2026_10-12-59.mp4",
+                  "path": "/SC/CRICIÚMA/SPADEL/QUADRA 2/29-12-2026/10h/QUADRA 2_29-12-2026_10-12-59.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/29-12-2026/10h/QUADRA%202_29-12-2026_10-12-59.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/CRICIÚMA/SPADEL/QUADRA%202/29-12-2026/10h/QUADRA%202_29-12-2026_10-12-59.jpg"
                 }
               ]
             }
