@@ -8159,6 +8159,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/29-12-2026/16h/Quadra%20Buchaim_29-12-2026_16-31-27.jpg"
                 }
               ]
+            },
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "Quadra Buchaim_29-12-2026_17-22-51.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Buchaim/29-12-2026/17h/Quadra Buchaim_29-12-2026_17-22-51.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/29-12-2026/17h/Quadra%20Buchaim_29-12-2026_17-22-51.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Buchaim/29-12-2026/17h/Quadra%20Buchaim_29-12-2026_17-22-51.jpg"
+                }
+              ]
             }
           }
         },
@@ -22683,6 +22693,18 @@
                   "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 3/28-12-2026/21h/QUADRA_28-12-2026_21-00-49.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/28-12-2026/21h/QUADRA_28-12-2026_21-00-49.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/28-12-2026/21h/QUADRA_28-12-2026_21-00-49.jpg"
+                }
+              ]
+            }
+          },
+          "29-12-2026": {
+            "17h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_29-12-2026_17-21-13.mp4",
+                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 3/29-12-2026/17h/QUADRA_29-12-2026_17-21-13.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/29-12-2026/17h/QUADRA_29-12-2026_17-21-13.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/29-12-2026/17h/QUADRA_29-12-2026_17-21-13.jpg"
                 }
               ]
             }
