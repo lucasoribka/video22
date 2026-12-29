@@ -3349,6 +3349,12 @@
                   "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/29-12-2026/15h/QUADRA_29-12-2026_15-11-56.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/15h/QUADRA_29-12-2026_15-11-56.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/15h/QUADRA_29-12-2026_15-11-56.jpg"
+                },
+                {
+                  "nome": "QUADRA_29-12-2026_15-54-36.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/29-12-2026/15h/QUADRA_29-12-2026_15-54-36.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/15h/QUADRA_29-12-2026_15-54-36.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/29-12-2026/15h/QUADRA_29-12-2026_15-54-36.jpg"
                 }
               ]
             }
@@ -10797,6 +10803,18 @@
                   "path": "/RS/PASSO FUNDO/ROCKET/PADEL 1/28-12-2026/19h/PADEL 1_28-12-2026_19-57-08.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/28-12-2026/19h/PADEL%201_28-12-2026_19-57-08.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/28-12-2026/19h/PADEL%201_28-12-2026_19-57-08.jpg"
+                }
+              ]
+            }
+          },
+          "29-12-2026": {
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "PADEL 1_29-12-2026_15-50-58.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 1/29-12-2026/15h/PADEL 1_29-12-2026_15-50-58.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/29-12-2026/15h/PADEL%201_29-12-2026_15-50-58.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%201/29-12-2026/15h/PADEL%201_29-12-2026_15-50-58.jpg"
                 }
               ]
             }
