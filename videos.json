@@ -3429,6 +3429,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/28-12-2026/21h/QUADRA_28-12-2026_21-29-49.jpg"
                 }
               ]
+            },
+            "22h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_28-12-2026_22-12-17.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/28-12-2026/22h/QUADRA_28-12-2026_22-12-17.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/28-12-2026/22h/QUADRA_28-12-2026_22-12-17.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/28-12-2026/22h/QUADRA_28-12-2026_22-12-17.jpg"
+                }
+              ]
             }
           }
         }
@@ -4707,18 +4717,6 @@
           }
         },
         "Pickleball 2": {
-          "11-11-2026": {
-            "21h": {
-              "_videos": [
-                {
-                  "nome": "Pickleball 2_11-11-2026_21-11-16.mp4",
-                  "path": "/MS/CAMPO GRANDE/SANTO GOL/Pickleball 2/11-11-2026/21h/Pickleball 2_11-11-2026_21-11-16.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/Pickleball%202/11-11-2026/21h/Pickleball%202_11-11-2026_21-11-16.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MS/CAMPO%20GRANDE/SANTO%20GOL/Pickleball%202/11-11-2026/21h/Pickleball%202_11-11-2026_21-11-16.jpg"
-                }
-              ]
-            }
-          },
           "21-12-2026": {
             "17h": {
               "_videos": [
@@ -6281,28 +6279,6 @@
       },
       "PAIOL": {
         "TRAVE 1": {
-          "19-12-2026": {
-            "11h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_11-21-24.mp4",
-                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/19-12-2026/11h/QUADRA_19-12-2026_11-21-24.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/19-12-2026/11h/QUADRA_19-12-2026_11-21-24.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/19-12-2026/11h/QUADRA_19-12-2026_11-21-24.jpg"
-                }
-              ]
-            },
-            "15h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_15-32-46.mp4",
-                  "path": "/PR/RIO NEGRO-PR/PAIOL/TRAVE 1/19-12-2026/15h/QUADRA_19-12-2026_15-32-46.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/19-12-2026/15h/QUADRA_19-12-2026_15-32-46.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/PAIOL/TRAVE%201/19-12-2026/15h/QUADRA_19-12-2026_15-32-46.jpg"
-                }
-              ]
-            }
-          },
           "20-12-2026": {
             "11h": {
               "_videos": [
@@ -6749,116 +6725,6 @@
       },
       "RESENHA SOCIETY": {
         "TRAVE 1": {
-          "18-12-2026": {
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_18-12-2026_19-17-09.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-17-09.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-17-09.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-17-09.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_19-38-35.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-38-35.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-38-35.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-38-35.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_19-40-57.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-40-57.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-40-57.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-40-57.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_19-41-32.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-41-32.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-41-32.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-41-32.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_19-52-33.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-52-33.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-52-33.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-52-33.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_19-55-54.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/19h/QUADRA_18-12-2026_19-55-54.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-55-54.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/19h/QUADRA_18-12-2026_19-55-54.jpg"
-                }
-              ]
-            },
-            "20h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_18-12-2026_20-00-25.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/20h/QUADRA_18-12-2026_20-00-25.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-00-25.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-00-25.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_20-26-25.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/20h/QUADRA_18-12-2026_20-26-25.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-26-25.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-26-25.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_20-59-27.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/20h/QUADRA_18-12-2026_20-59-27.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-59-27.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/20h/QUADRA_18-12-2026_20-59-27.jpg"
-                }
-              ]
-            },
-            "21h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_18-12-2026_21-02-13.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-02-13.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-02-13.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-02-13.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-13-09.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-13-09.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-13-09.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-13-09.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-13-45.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-13-45.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-13-45.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-13-45.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-16-40.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-16-40.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-16-40.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-16-40.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-17-57.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-17-57.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-17-57.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-17-57.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-20-08.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-20-08.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-20-08.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-20-08.jpg"
-                },
-                {
-                  "nome": "QUADRA_18-12-2026_21-26-30.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 1/18-12-2026/21h/QUADRA_18-12-2026_21-26-30.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-26-30.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%201/18-12-2026/21h/QUADRA_18-12-2026_21-26-30.jpg"
-                }
-              ]
-            }
-          },
           "21-12-2026": {
             "19h": {
               "_videos": [
@@ -7087,230 +6953,6 @@
           }
         },
         "TRAVE 2": {
-          "20-12-2026": {
-            "01h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_01-40-46.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/01h/QUADRA_20-12-2026_01-40-46.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/01h/QUADRA_20-12-2026_01-40-46.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/01h/QUADRA_20-12-2026_01-40-46.jpg"
-                }
-              ]
-            },
-            "04h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_04-13-01.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/04h/QUADRA_20-12-2026_04-13-01.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/04h/QUADRA_20-12-2026_04-13-01.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/04h/QUADRA_20-12-2026_04-13-01.jpg"
-                }
-              ]
-            },
-            "05h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_05-26-02.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/05h/QUADRA_20-12-2026_05-26-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/05h/QUADRA_20-12-2026_05-26-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/05h/QUADRA_20-12-2026_05-26-02.jpg"
-                }
-              ]
-            },
-            "06h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_06-06-49.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/06h/QUADRA_20-12-2026_06-06-49.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/06h/QUADRA_20-12-2026_06-06-49.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/06h/QUADRA_20-12-2026_06-06-49.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_06-49-07.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/06h/QUADRA_20-12-2026_06-49-07.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/06h/QUADRA_20-12-2026_06-49-07.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/06h/QUADRA_20-12-2026_06-49-07.jpg"
-                }
-              ]
-            },
-            "07h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_07-31-30.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/07h/QUADRA_20-12-2026_07-31-30.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/07h/QUADRA_20-12-2026_07-31-30.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/07h/QUADRA_20-12-2026_07-31-30.jpg"
-                }
-              ]
-            },
-            "08h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_08-14-04.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/08h/QUADRA_20-12-2026_08-14-04.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/08h/QUADRA_20-12-2026_08-14-04.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/08h/QUADRA_20-12-2026_08-14-04.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_08-56-35.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/08h/QUADRA_20-12-2026_08-56-35.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/08h/QUADRA_20-12-2026_08-56-35.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/08h/QUADRA_20-12-2026_08-56-35.jpg"
-                }
-              ]
-            },
-            "09h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_09-38-58.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/09h/QUADRA_20-12-2026_09-38-58.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/09h/QUADRA_20-12-2026_09-38-58.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/09h/QUADRA_20-12-2026_09-38-58.jpg"
-                }
-              ]
-            },
-            "10h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_10-21-16.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/10h/QUADRA_20-12-2026_10-21-16.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/10h/QUADRA_20-12-2026_10-21-16.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/10h/QUADRA_20-12-2026_10-21-16.jpg"
-                }
-              ]
-            },
-            "11h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_11-03-51.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/11h/QUADRA_20-12-2026_11-03-51.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/11h/QUADRA_20-12-2026_11-03-51.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/11h/QUADRA_20-12-2026_11-03-51.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_11-46-09.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/11h/QUADRA_20-12-2026_11-46-09.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/11h/QUADRA_20-12-2026_11-46-09.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/11h/QUADRA_20-12-2026_11-46-09.jpg"
-                }
-              ]
-            },
-            "12h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_12-28-40.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/12h/QUADRA_20-12-2026_12-28-40.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/12h/QUADRA_20-12-2026_12-28-40.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/12h/QUADRA_20-12-2026_12-28-40.jpg"
-                }
-              ]
-            },
-            "13h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_13-11-02.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/13h/QUADRA_20-12-2026_13-11-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/13h/QUADRA_20-12-2026_13-11-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/13h/QUADRA_20-12-2026_13-11-02.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_13-53-17.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/13h/QUADRA_20-12-2026_13-53-17.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/13h/QUADRA_20-12-2026_13-53-17.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/13h/QUADRA_20-12-2026_13-53-17.jpg"
-                }
-              ]
-            },
-            "14h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_14-35-31.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/14h/QUADRA_20-12-2026_14-35-31.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/14h/QUADRA_20-12-2026_14-35-31.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/14h/QUADRA_20-12-2026_14-35-31.jpg"
-                }
-              ]
-            },
-            "15h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_15-17-50.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/15h/QUADRA_20-12-2026_15-17-50.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/15h/QUADRA_20-12-2026_15-17-50.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/15h/QUADRA_20-12-2026_15-17-50.jpg"
-                }
-              ]
-            },
-            "16h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_16-00-17.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/16h/QUADRA_20-12-2026_16-00-17.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/16h/QUADRA_20-12-2026_16-00-17.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/16h/QUADRA_20-12-2026_16-00-17.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_16-42-51.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/16h/QUADRA_20-12-2026_16-42-51.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/16h/QUADRA_20-12-2026_16-42-51.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/16h/QUADRA_20-12-2026_16-42-51.jpg"
-                }
-              ]
-            },
-            "17h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_17-25-06.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/17h/QUADRA_20-12-2026_17-25-06.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/17h/QUADRA_20-12-2026_17-25-06.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/17h/QUADRA_20-12-2026_17-25-06.jpg"
-                }
-              ]
-            },
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_18-07-32.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/18h/QUADRA_20-12-2026_18-07-32.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-07-32.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-07-32.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_18-09-52.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/18h/QUADRA_20-12-2026_18-09-52.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-09-52.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-09-52.jpg"
-                },
-                {
-                  "nome": "QUADRA_20-12-2026_18-52-06.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/18h/QUADRA_20-12-2026_18-52-06.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-52-06.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/18h/QUADRA_20-12-2026_18-52-06.jpg"
-                }
-              ]
-            },
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_19-35-53.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/19h/QUADRA_20-12-2026_19-35-53.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/19h/QUADRA_20-12-2026_19-35-53.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/19h/QUADRA_20-12-2026_19-35-53.jpg"
-                }
-              ]
-            },
-            "21h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_20-12-2026_21-46-45.mp4",
-                  "path": "/PR/RIO NEGRO-PR/RESENHA SOCIETY/TRAVE 2/20-12-2026/21h/QUADRA_20-12-2026_21-46-45.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/21h/QUADRA_20-12-2026_21-46-45.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/PR/RIO%20NEGRO-PR/RESENHA%20SOCIETY/TRAVE%202/20-12-2026/21h/QUADRA_20-12-2026_21-46-45.jpg"
-                }
-              ]
-            }
-          },
           "21-12-2026": {
             "00h": {
               "_videos": [
@@ -8553,28 +8195,6 @@
           }
         },
         "Quadra Tri Hoteis": {
-          "23-12-2026": {
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Tri Hoteis_23-12-2026_18-44-10.mp4",
-                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/23-12-2026/18h/Quadra Tri Hoteis_23-12-2026_18-44-10.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/23-12-2026/18h/Quadra%20Tri%20Hoteis_23-12-2026_18-44-10.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/23-12-2026/18h/Quadra%20Tri%20Hoteis_23-12-2026_18-44-10.jpg"
-                }
-              ]
-            },
-            "20h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Tri Hoteis_23-12-2026_20-46-37.mp4",
-                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Tri Hoteis/23-12-2026/20h/Quadra Tri Hoteis_23-12-2026_20-46-37.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/23-12-2026/20h/Quadra%20Tri%20Hoteis_23-12-2026_20-46-37.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Tri%20Hoteis/23-12-2026/20h/Quadra%20Tri%20Hoteis_23-12-2026_20-46-37.jpg"
-                }
-              ]
-            }
-          },
           "24-12-2026": {
             "17h": {
               "_videos": [
@@ -8721,94 +8341,6 @@
     "OSÓRIO": {
       "PADEL LIFE OSÓRIO": {
         "Quadra Dr. Cristiano Evaldt": {
-          "10-12-2026": {
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_18-21-06.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/18h/Quadra Dr. Cristiano Evaldt_10-12-2026_18-21-06.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-21-06.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-21-06.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_18-35-51.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/18h/Quadra Dr. Cristiano Evaldt_10-12-2026_18-35-51.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-35-51.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-35-51.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_18-51-51.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/18h/Quadra Dr. Cristiano Evaldt_10-12-2026_18-51-51.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-51-51.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-51-51.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_18-54-31.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/18h/Quadra Dr. Cristiano Evaldt_10-12-2026_18-54-31.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-54-31.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/18h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_18-54-31.jpg"
-                }
-              ]
-            },
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-13-55.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-13-55.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-13-55.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-13-55.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-20-17.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-20-17.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-20-17.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-20-17.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-20-56.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-20-56.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-20-56.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-20-56.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-22-26.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-22-26.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-22-26.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-22-26.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-41-52.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-41-52.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-41-52.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-41-52.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-43-46.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-43-46.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-43-46.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-43-46.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-47-31.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-47-31.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-47-31.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-47-31.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-49-34.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-49-34.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-49-34.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-49-34.jpg"
-                },
-                {
-                  "nome": "Quadra Dr. Cristiano Evaldt_10-12-2026_19-56-25.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Dr. Cristiano Evaldt/10-12-2026/19h/Quadra Dr. Cristiano Evaldt_10-12-2026_19-56-25.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-56-25.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Dr.%20Cristiano%20Evaldt/10-12-2026/19h/Quadra%20Dr.%20Cristiano%20Evaldt_10-12-2026_19-56-25.jpg"
-                }
-              ]
-            }
-          },
           "14-12-2026": {
             "18h": {
               "_videos": [
@@ -9039,56 +8571,6 @@
           }
         },
         "Quadra Rifa Padel": {
-          "10-12-2026": {
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_18-12-52.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/18h/Quadra Rifa Padel_10-12-2026_18-12-52.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/18h/Quadra%20Rifa%20Padel_10-12-2026_18-12-52.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/18h/Quadra%20Rifa%20Padel_10-12-2026_18-12-52.jpg"
-                },
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_18-51-01.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/18h/Quadra Rifa Padel_10-12-2026_18-51-01.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/18h/Quadra%20Rifa%20Padel_10-12-2026_18-51-01.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/18h/Quadra%20Rifa%20Padel_10-12-2026_18-51-01.jpg"
-                }
-              ]
-            },
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_19-05-44.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/19h/Quadra Rifa Padel_10-12-2026_19-05-44.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/19h/Quadra%20Rifa%20Padel_10-12-2026_19-05-44.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/19h/Quadra%20Rifa%20Padel_10-12-2026_19-05-44.jpg"
-                },
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_19-13-39.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/19h/Quadra Rifa Padel_10-12-2026_19-13-39.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/19h/Quadra%20Rifa%20Padel_10-12-2026_19-13-39.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/19h/Quadra%20Rifa%20Padel_10-12-2026_19-13-39.jpg"
-                }
-              ]
-            },
-            "20h": {
-              "_videos": [
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_20-31-26.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/20h/Quadra Rifa Padel_10-12-2026_20-31-26.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/20h/Quadra%20Rifa%20Padel_10-12-2026_20-31-26.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/20h/Quadra%20Rifa%20Padel_10-12-2026_20-31-26.jpg"
-                },
-                {
-                  "nome": "Quadra Rifa Padel_10-12-2026_20-45-05.mp4",
-                  "path": "/RS/OSÓRIO/PADEL LIFE OSÓRIO/Quadra Rifa Padel/10-12-2026/20h/Quadra Rifa Padel_10-12-2026_20-45-05.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/20h/Quadra%20Rifa%20Padel_10-12-2026_20-45-05.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/OSÓRIO/PADEL%20LIFE%20OSÓRIO/Quadra%20Rifa%20Padel/10-12-2026/20h/Quadra%20Rifa%20Padel_10-12-2026_20-45-05.jpg"
-                }
-              ]
-            }
-          },
           "14-12-2026": {
             "19h": {
               "_videos": [
@@ -11295,18 +10777,6 @@
           }
         },
         "PADEL 2": {
-          "18-12-2026": {
-            "08h": {
-              "_videos": [
-                {
-                  "nome": "PADEL 2_18-12-2026_08-05-55.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 2/18-12-2026/08h/PADEL 2_18-12-2026_08-05-55.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/18-12-2026/08h/PADEL%202_18-12-2026_08-05-55.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/18-12-2026/08h/PADEL%202_18-12-2026_08-05-55.jpg"
-                }
-              ]
-            }
-          },
           "19-12-2026": {
             "09h": {
               "_videos": [
@@ -11499,66 +10969,6 @@
           }
         },
         "PADEL 3": {
-          "16-12-2026": {
-            "06h": {
-              "_videos": [
-                {
-                  "nome": "PADEL 3_16-12-2026_06-13-04.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/06h/PADEL 3_16-12-2026_06-13-04.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/06h/PADEL%203_16-12-2026_06-13-04.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/06h/PADEL%203_16-12-2026_06-13-04.jpg"
-                },
-                {
-                  "nome": "PADEL 3_16-12-2026_06-14-02.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/06h/PADEL 3_16-12-2026_06-14-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/06h/PADEL%203_16-12-2026_06-14-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/06h/PADEL%203_16-12-2026_06-14-02.jpg"
-                }
-              ]
-            },
-            "10h": {
-              "_videos": [
-                {
-                  "nome": "PADEL 3_16-12-2026_10-32-58.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/10h/PADEL 3_16-12-2026_10-32-58.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/10h/PADEL%203_16-12-2026_10-32-58.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/10h/PADEL%203_16-12-2026_10-32-58.jpg"
-                },
-                {
-                  "nome": "PADEL 3_16-12-2026_10-52-10.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/10h/PADEL 3_16-12-2026_10-52-10.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/10h/PADEL%203_16-12-2026_10-52-10.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/10h/PADEL%203_16-12-2026_10-52-10.jpg"
-                }
-              ]
-            },
-            "17h": {
-              "_videos": [
-                {
-                  "nome": "PADEL 3_16-12-2026_17-07-57.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/17h/PADEL 3_16-12-2026_17-07-57.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/17h/PADEL%203_16-12-2026_17-07-57.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/17h/PADEL%203_16-12-2026_17-07-57.jpg"
-                }
-              ]
-            },
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "PADEL 3_16-12-2026_18-07-02.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/18h/PADEL 3_16-12-2026_18-07-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/18h/PADEL%203_16-12-2026_18-07-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/18h/PADEL%203_16-12-2026_18-07-02.jpg"
-                },
-                {
-                  "nome": "PADEL 3_16-12-2026_18-45-39.mp4",
-                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 3/16-12-2026/18h/PADEL 3_16-12-2026_18-45-39.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/18h/PADEL%203_16-12-2026_18-45-39.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%203/16-12-2026/18h/PADEL%203_16-12-2026_18-45-39.jpg"
-                }
-              ]
-            }
-          },
           "18-12-2026": {
             "13h": {
               "_videos": [
@@ -18139,34 +17549,6 @@
     "JOINVILLE": {
       "TENNIS CENTER": {
         "QUADRA 1": {
-          "19-12-2026": {
-            "12h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_12-23-47.mp4",
-                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/19-12-2026/12h/QUADRA_19-12-2026_12-23-47.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/12h/QUADRA_19-12-2026_12-23-47.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/12h/QUADRA_19-12-2026_12-23-47.jpg"
-                }
-              ]
-            },
-            "14h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_14-12-31.mp4",
-                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/19-12-2026/14h/QUADRA_19-12-2026_14-12-31.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/14h/QUADRA_19-12-2026_14-12-31.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/14h/QUADRA_19-12-2026_14-12-31.jpg"
-                },
-                {
-                  "nome": "QUADRA_19-12-2026_14-33-45.mp4",
-                  "path": "/SC/JOINVILLE/TENNIS CENTER/QUADRA 1/19-12-2026/14h/QUADRA_19-12-2026_14-33-45.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/14h/QUADRA_19-12-2026_14-33-45.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/JOINVILLE/TENNIS%20CENTER/QUADRA%201/19-12-2026/14h/QUADRA_19-12-2026_14-33-45.jpg"
-                }
-              ]
-            }
-          },
           "21-12-2026": {
             "21h": {
               "_videos": [
@@ -21849,56 +21231,6 @@
           }
         },
         "QUADRA RICAR": {
-          "21-12-2026": {
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_19-47-39.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/19h/QUADRA_21-12-2026_19-47-39.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/19h/QUADRA_21-12-2026_19-47-39.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/19h/QUADRA_21-12-2026_19-47-39.jpg"
-                }
-              ]
-            },
-            "20h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_20-22-18.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-22-18.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-22-18.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-22-18.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_20-29-42.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-29-42.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-29-42.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-29-42.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_20-46-05.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-46-05.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-46-05.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-46-05.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_20-47-27.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-47-27.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-47-27.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/20h/QUADRA_21-12-2026_20-47-27.jpg"
-                }
-              ]
-            },
-            "21h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_21-42-23.mp4",
-                  "path": "/SC/MAFRA-SC/TW PADEL/QUADRA RICAR/21-12-2026/21h/QUADRA_21-12-2026_21-42-23.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/21h/QUADRA_21-12-2026_21-42-23.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/TW%20PADEL/QUADRA%20RICAR/21-12-2026/21h/QUADRA_21-12-2026_21-42-23.jpg"
-                }
-              ]
-            }
-          },
           "22-12-2026": {
             "15h": {
               "_videos": [
@@ -22105,184 +21437,6 @@
     "PAPANDUVA-SC": {
       "RAVENNA": {
         "QUADRA": {
-          "22-12-2026": {
-            "20h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_22-12-2026_20-14-09.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-14-09.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-14-09.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-14-09.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-15-02.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-15-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-15-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-15-02.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-20-03.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-20-03.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-20-03.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-20-03.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-25-57.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-25-57.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-25-57.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-25-57.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-32-03.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-03.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-03.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-03.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-32-36.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-36.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-36.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-32-36.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-38-05.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-05.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-05.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-05.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-38-31.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-31.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-31.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-38-31.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-41-07.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-41-07.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-41-07.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-41-07.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-45-04.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-45-04.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-45-04.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-45-04.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-46-19.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-46-19.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-46-19.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-46-19.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-49-47.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-49-47.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-49-47.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-49-47.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-50-15.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-15.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-15.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-15.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-50-34.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-34.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-34.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-50-34.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-51-07.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-07.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-07.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-07.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-51-24.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-24.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-24.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-51-24.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_20-52-02.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/20h/QUADRA_22-12-2026_20-52-02.jpg"
-                }
-              ]
-            },
-            "21h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_22-12-2026_21-00-19.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-19.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-00-49.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-00-49.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-09-22.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-09-22.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-09-22.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-09-22.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-10-00.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-10-00.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-10-00.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-10-00.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-21-55.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-21-55.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-21-55.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-21-55.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-23-08.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-23-08.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-23-08.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-23-08.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-24-42.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-24-42.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-24-42.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-24-42.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-30-23.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-30-23.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-30-23.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-30-23.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-31-15.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-31-15.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-31-15.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-31-15.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-38-47.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-38-47.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-38-47.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-38-47.jpg"
-                },
-                {
-                  "nome": "QUADRA_22-12-2026_21-46-09.mp4",
-                  "path": "/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-46-09.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-46-09.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/PAPANDUVA-SC/RAVENNA/QUADRA/22-12-2026/21h/QUADRA_22-12-2026_21-46-09.jpg"
-                }
-              ]
-            }
-          },
           "23-12-2026": {
             "18h": {
               "_videos": [
@@ -23443,28 +22597,6 @@
           }
         },
         "AREIA 3": {
-          "16-12-2026": {
-            "07h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_16-12-2026_07-00-46.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 3/16-12-2026/07h/QUADRA_16-12-2026_07-00-46.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/16-12-2026/07h/QUADRA_16-12-2026_07-00-46.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/16-12-2026/07h/QUADRA_16-12-2026_07-00-46.jpg"
-                }
-              ]
-            },
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_16-12-2026_18-57-41.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/AREIA 3/16-12-2026/18h/QUADRA_16-12-2026_18-57-41.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/16-12-2026/18h/QUADRA_16-12-2026_18-57-41.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/AREIA%203/16-12-2026/18h/QUADRA_16-12-2026_18-57-41.jpg"
-                }
-              ]
-            }
-          },
           "17-12-2026": {
             "18h": {
               "_videos": [
@@ -23735,38 +22867,6 @@
           }
         },
         "Quadra Caminho do Saber": {
-          "19-12-2026": {
-            "09h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_09-57-57.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Caminho do Saber/19-12-2026/09h/QUADRA_19-12-2026_09-57-57.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/09h/QUADRA_19-12-2026_09-57-57.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/09h/QUADRA_19-12-2026_09-57-57.jpg"
-                }
-              ]
-            },
-            "10h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_10-34-49.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Caminho do Saber/19-12-2026/10h/QUADRA_19-12-2026_10-34-49.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/10h/QUADRA_19-12-2026_10-34-49.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/10h/QUADRA_19-12-2026_10-34-49.jpg"
-                }
-              ]
-            },
-            "15h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_19-12-2026_15-02-33.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Caminho do Saber/19-12-2026/15h/QUADRA_19-12-2026_15-02-33.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/15h/QUADRA_19-12-2026_15-02-33.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Caminho%20do%20Saber/19-12-2026/15h/QUADRA_19-12-2026_15-02-33.jpg"
-                }
-              ]
-            }
-          },
           "20-12-2026": {
             "11h": {
               "_videos": [
@@ -24105,62 +23205,6 @@
           }
         },
         "Quadra WB Telecom - WB Soluções em TI": {
-          "21-12-2026": {
-            "11h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_11-14-43.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/11h/QUADRA_21-12-2026_11-14-43.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/11h/QUADRA_21-12-2026_11-14-43.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/11h/QUADRA_21-12-2026_11-14-43.jpg"
-                }
-              ]
-            },
-            "18h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_18-24-27.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/18h/QUADRA_21-12-2026_18-24-27.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-24-27.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-24-27.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_18-54-05.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-05.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-05.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-05.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_18-54-41.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-41.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-41.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-54-41.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_18-58-26.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/18h/QUADRA_21-12-2026_18-58-26.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-58-26.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/18h/QUADRA_21-12-2026_18-58-26.jpg"
-                }
-              ]
-            },
-            "19h": {
-              "_videos": [
-                {
-                  "nome": "QUADRA_21-12-2026_19-20-06.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/19h/QUADRA_21-12-2026_19-20-06.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/19h/QUADRA_21-12-2026_19-20-06.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/19h/QUADRA_21-12-2026_19-20-06.jpg"
-                },
-                {
-                  "nome": "QUADRA_21-12-2026_19-25-32.mp4",
-                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra WB Telecom - WB Soluções em TI/21-12-2026/19h/QUADRA_21-12-2026_19-25-32.mp4",
-                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/19h/QUADRA_21-12-2026_19-25-32.mp4",
-                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20WB%20Telecom%20-%20WB%20Soluções%20em%20TI/21-12-2026/19h/QUADRA_21-12-2026_19-25-32.jpg"
-                }
-              ]
-            }
-          },
           "22-12-2026": {
             "11h": {
               "_videos": [
