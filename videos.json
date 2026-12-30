@@ -10929,6 +10929,12 @@
                   "path": "/RS/PASSO FUNDO/ROCKET/PADEL 2/30-12-2026/15h/PADEL 2_30-12-2026_15-30-44.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/30-12-2026/15h/PADEL%202_30-12-2026_15-30-44.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/30-12-2026/15h/PADEL%202_30-12-2026_15-30-44.jpg"
+                },
+                {
+                  "nome": "PADEL 2_30-12-2026_15-34-33.mp4",
+                  "path": "/RS/PASSO FUNDO/ROCKET/PADEL 2/30-12-2026/15h/PADEL 2_30-12-2026_15-34-33.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/30-12-2026/15h/PADEL%202_30-12-2026_15-34-33.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/PASSO%20FUNDO/ROCKET/PADEL%202/30-12-2026/15h/PADEL%202_30-12-2026_15-34-33.jpg"
                 }
               ]
             }
@@ -20373,6 +20379,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%202/30-12-2026/12h/QUADRA_30-12-2026_12-18-10.jpg"
                 }
               ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_30-12-2026_15-32-37.mp4",
+                  "path": "/SC/MAFRA-SC/RIOMAFRA PADEL/QUADRA 2/30-12-2026/15h/QUADRA_30-12-2026_15-32-37.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%202/30-12-2026/15h/QUADRA_30-12-2026_15-32-37.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/MAFRA-SC/RIOMAFRA%20PADEL/QUADRA%202/30-12-2026/15h/QUADRA_30-12-2026_15-32-37.jpg"
+                }
+              ]
             }
           }
         },
@@ -23153,6 +23169,16 @@
                   "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Truck Center/30-12-2026/14h/QUADRA_30-12-2026_14-56-16.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/30-12-2026/14h/QUADRA_30-12-2026_14-56-16.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/30-12-2026/14h/QUADRA_30-12-2026_14-56-16.jpg"
+                }
+              ]
+            },
+            "15h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_30-12-2026_15-34-09.mp4",
+                  "path": "/SC/SÃO BENTO DO SUL-SC/COLISEU/Quadra Truck Center/30-12-2026/15h/QUADRA_30-12-2026_15-34-09.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/30-12-2026/15h/QUADRA_30-12-2026_15-34-09.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/SC/SÃO%20BENTO%20DO%20SUL-SC/COLISEU/Quadra%20Truck%20Center/30-12-2026/15h/QUADRA_30-12-2026_15-34-09.jpg"
                 }
               ]
             }
