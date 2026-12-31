@@ -3371,6 +3371,16 @@
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/31-12-2026/17h/QUADRA_31-12-2026_17-29-29.jpg"
                 }
               ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "QUADRA_31-12-2026_18-12-13.mp4",
+                  "path": "/MG/BELO HORIZONTE/ARENA TIROL/QUADRA 2/31-12-2026/18h/QUADRA_31-12-2026_18-12-13.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/31-12-2026/18h/QUADRA_31-12-2026_18-12-13.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/MG/BELO%20HORIZONTE/ARENA%20TIROL/QUADRA%202/31-12-2026/18h/QUADRA_31-12-2026_18-12-13.jpg"
+                }
+              ]
             }
           }
         }
@@ -7997,6 +8007,16 @@
                   "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Bclar/31-12-2026/16h/Quadra Bclar_31-12-2026_16-18-08.mp4",
                   "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/31-12-2026/16h/Quadra%20Bclar_31-12-2026_16-18-08.mp4",
                   "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/31-12-2026/16h/Quadra%20Bclar_31-12-2026_16-18-08.jpg"
+                }
+              ]
+            },
+            "18h": {
+              "_videos": [
+                {
+                  "nome": "Quadra Bclar_31-12-2026_18-08-39.mp4",
+                  "path": "/RS/CAPÃO DA CANOA/PADEL LIFE/Quadra Bclar/31-12-2026/18h/Quadra Bclar_31-12-2026_18-08-39.mp4",
+                  "url_preview": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/31-12-2026/18h/Quadra%20Bclar_31-12-2026_18-08-39.mp4",
+                  "thumbnail": "https://f005.backblazeb2.com/file/gravaainet/RS/CAPÃO%20DA%20CANOA/PADEL%20LIFE/Quadra%20Bclar/31-12-2026/18h/Quadra%20Bclar_31-12-2026_18-08-39.jpg"
                 }
               ]
             }
